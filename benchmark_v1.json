@@ -1,0 +1,6262 @@
+{
+  "engine_version": "equiplan-v1/1.0.0",
+  "ortools_version": "9.15.6755",
+  "python_version": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "budget_s": 10.0,
+  "records": [
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "4ecf7050fad4f0e48a8c3b3247572fc1d5bf7e9d9aa37d550757b105c484905b",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 520,
+      "participation_floor": 494,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "A1",
+        "B1",
+        "C2"
+      ],
+      "metrics": {
+        "allocations": 520,
+        "unique_students": 520,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4500,
+        "travel_minutes": 0,
+        "local_count": 120,
+        "coverage": {
+          "I00": {
+            "eligible": 20,
+            "reached": 12,
+            "basis_points": 6000
+          },
+          "I01": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I02": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I03": {
+            "eligible": 20,
+            "reached": 14,
+            "basis_points": 7000
+          },
+          "I04": {
+            "eligible": 20,
+            "reached": 16,
+            "basis_points": 8000
+          },
+          "I05": {
+            "eligible": 20,
+            "reached": 18,
+            "basis_points": 9000
+          },
+          "I06": {
+            "eligible": 20,
+            "reached": 14,
+            "basis_points": 7000
+          },
+          "I07": {
+            "eligible": 20,
+            "reached": 13,
+            "basis_points": 6500
+          },
+          "I08": {
+            "eligible": 20,
+            "reached": 14,
+            "basis_points": 7000
+          },
+          "I09": {
+            "eligible": 20,
+            "reached": 15,
+            "basis_points": 7500
+          },
+          "I10": {
+            "eligible": 20,
+            "reached": 17,
+            "basis_points": 8500
+          },
+          "I11": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I12": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I13": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I14": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I15": {
+            "eligible": 20,
+            "reached": 13,
+            "basis_points": 6500
+          },
+          "I16": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I17": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I18": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I19": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I20": {
+            "eligible": 20,
+            "reached": 12,
+            "basis_points": 6000
+          },
+          "I21": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I22": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I23": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I24": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I25": {
+            "eligible": 20,
+            "reached": 14,
+            "basis_points": 7000
+          },
+          "I26": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I27": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I28": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I29": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I30": {
+            "eligible": 20,
+            "reached": 10,
+            "basis_points": 5000
+          },
+          "I31": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I32": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I33": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I34": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I35": {
+            "eligible": 20,
+            "reached": 10,
+            "basis_points": 5000
+          },
+          "I36": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I37": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I38": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I39": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I40": {
+            "eligible": 20,
+            "reached": 13,
+            "basis_points": 6500
+          },
+          "I41": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I42": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I43": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I44": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I45": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I46": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I47": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I48": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "I49": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 520,
+          "bound": 520.0,
+          "solver_seconds": 0.169601
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4500,
+          "bound": 4500,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 520,
+          "bound": 520,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 0,
+          "bound": 0,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 520,
+          "bound": 520,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 299,
+        "variables": 1211,
+        "build_seconds": 0.028441,
+        "coverage_upper_bound_bp": 4500
+      },
+      "seconds": 0.342575,
+      "time_budget_s": 10.0,
+      "dataset": "legacy",
+      "seed": 42,
+      "student_count": 1000,
+      "option_count": 6
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "bfee92b5c75b452a22ed510869ce4d59d72a2522b7c722d49164e791ee31928e",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a1",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4545,
+        "travel_minutes": 5425,
+        "local_count": 160,
+        "coverage": {
+          "i00": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i01": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i02": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i03": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i04": {
+            "eligible": 20,
+            "reached": 10,
+            "basis_points": 5000
+          },
+          "i05": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i06": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i07": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i08": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i09": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i10": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i11": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i12": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i13": {
+            "eligible": 23,
+            "reached": 11,
+            "basis_points": 4782
+          },
+          "i14": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i15": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i16": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i17": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i18": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i19": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i20": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i21": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i22": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i23": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i24": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i25": {
+            "eligible": 39,
+            "reached": 18,
+            "basis_points": 4615
+          },
+          "i26": {
+            "eligible": 38,
+            "reached": 18,
+            "basis_points": 4736
+          },
+          "i27": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i28": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i29": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i30": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i31": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i32": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i33": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i34": {
+            "eligible": 31,
+            "reached": 15,
+            "basis_points": 4838
+          },
+          "i35": {
+            "eligible": 39,
+            "reached": 18,
+            "basis_points": 4615
+          },
+          "i36": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i37": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i38": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i39": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i40": {
+            "eligible": 22,
+            "reached": 12,
+            "basis_points": 5454
+          },
+          "i41": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i42": {
+            "eligible": 37,
+            "reached": 17,
+            "basis_points": 4594
+          },
+          "i43": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i44": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i45": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i46": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i47": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i48": {
+            "eligible": 20,
+            "reached": 10,
+            "basis_points": 5000
+          },
+          "i49": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 3.788213
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4545,
+          "bound": 4545,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 5425,
+          "bound": 5425,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 482,
+        "variables": 4662,
+        "build_seconds": 0.054299,
+        "coverage_upper_bound_bp": 4545
+      },
+      "seconds": 4.011283,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 1,
+      "student_count": 1000,
+      "option_count": 8
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "57be80f8ddd2cfb74eb33d9061e9c982b6fe7d463a1dcb3ba3415916987ebc9b",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a2",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4516,
+        "travel_minutes": 4950,
+        "local_count": 165,
+        "coverage": {
+          "i00": {
+            "eligible": 4,
+            "reached": 2,
+            "basis_points": 5000
+          },
+          "i01": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i02": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i03": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i04": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          },
+          "i05": {
+            "eligible": 20,
+            "reached": 10,
+            "basis_points": 5000
+          },
+          "i06": {
+            "eligible": 31,
+            "reached": 14,
+            "basis_points": 4516
+          },
+          "i07": {
+            "eligible": 31,
+            "reached": 14,
+            "basis_points": 4516
+          },
+          "i08": {
+            "eligible": 29,
+            "reached": 14,
+            "basis_points": 4827
+          },
+          "i09": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i10": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i11": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i12": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i13": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i14": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i15": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i16": {
+            "eligible": 31,
+            "reached": 14,
+            "basis_points": 4516
+          },
+          "i17": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i18": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i19": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i20": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i21": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i22": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i23": {
+            "eligible": 29,
+            "reached": 14,
+            "basis_points": 4827
+          },
+          "i24": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i25": {
+            "eligible": 36,
+            "reached": 17,
+            "basis_points": 4722
+          },
+          "i26": {
+            "eligible": 32,
+            "reached": 15,
+            "basis_points": 4687
+          },
+          "i27": {
+            "eligible": 4,
+            "reached": 2,
+            "basis_points": 5000
+          },
+          "i28": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i29": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i30": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i31": {
+            "eligible": 26,
+            "reached": 13,
+            "basis_points": 5000
+          },
+          "i32": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i33": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i34": {
+            "eligible": 32,
+            "reached": 15,
+            "basis_points": 4687
+          },
+          "i35": {
+            "eligible": 29,
+            "reached": 14,
+            "basis_points": 4827
+          },
+          "i36": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i37": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i38": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i39": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i40": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i41": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i42": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i43": {
+            "eligible": 30,
+            "reached": 14,
+            "basis_points": 4666
+          },
+          "i44": {
+            "eligible": 41,
+            "reached": 19,
+            "basis_points": 4634
+          },
+          "i45": {
+            "eligible": 3,
+            "reached": 2,
+            "basis_points": 6666
+          },
+          "i46": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i47": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          },
+          "i48": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i49": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 3.196021
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4516,
+          "bound": 4516,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 4950,
+          "bound": 4950,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 458,
+        "variables": 4382,
+        "build_seconds": 0.094259,
+        "coverage_upper_bound_bp": 4516
+      },
+      "seconds": 3.413918,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 2,
+      "student_count": 1000,
+      "option_count": 8
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "47116233439a989dfd4b7a070cc8317c608c780e4bf52680426da90a2b9ce916",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a1",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4523,
+        "travel_minutes": 5330,
+        "local_count": 161,
+        "coverage": {
+          "i00": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i01": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i02": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i03": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i04": {
+            "eligible": 23,
+            "reached": 11,
+            "basis_points": 4782
+          },
+          "i05": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i06": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i07": {
+            "eligible": 23,
+            "reached": 11,
+            "basis_points": 4782
+          },
+          "i08": {
+            "eligible": 42,
+            "reached": 19,
+            "basis_points": 4523
+          },
+          "i09": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i10": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i11": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i12": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i13": {
+            "eligible": 23,
+            "reached": 11,
+            "basis_points": 4782
+          },
+          "i14": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i15": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i16": {
+            "eligible": 31,
+            "reached": 15,
+            "basis_points": 4838
+          },
+          "i17": {
+            "eligible": 42,
+            "reached": 19,
+            "basis_points": 4523
+          },
+          "i18": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i19": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i20": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i21": {
+            "eligible": 20,
+            "reached": 10,
+            "basis_points": 5000
+          },
+          "i22": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i23": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i24": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i25": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i26": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i27": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i28": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i29": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i30": {
+            "eligible": 20,
+            "reached": 10,
+            "basis_points": 5000
+          },
+          "i31": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i32": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i33": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i34": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i35": {
+            "eligible": 47,
+            "reached": 22,
+            "basis_points": 4680
+          },
+          "i36": {
+            "eligible": 4,
+            "reached": 2,
+            "basis_points": 5000
+          },
+          "i37": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i38": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i39": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i40": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i41": {
+            "eligible": 23,
+            "reached": 11,
+            "basis_points": 4782
+          },
+          "i42": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i43": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i44": {
+            "eligible": 31,
+            "reached": 15,
+            "basis_points": 4838
+          },
+          "i45": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i46": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i47": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i48": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i49": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 3.164898
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4523,
+          "bound": 4523,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 5330,
+          "bound": 5330,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 463,
+        "variables": 4543,
+        "build_seconds": 0.061162,
+        "coverage_upper_bound_bp": 4523
+      },
+      "seconds": 3.344031,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 3,
+      "student_count": 1000,
+      "option_count": 8
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "1c504573ee2b5580abb10d1c5616dcfc4bcfcb8b538d9a2bf1d8c55f9e0af014",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a2",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4516,
+        "travel_minutes": 5045,
+        "local_count": 164,
+        "coverage": {
+          "i00": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i01": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i02": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i03": {
+            "eligible": 23,
+            "reached": 11,
+            "basis_points": 4782
+          },
+          "i04": {
+            "eligible": 20,
+            "reached": 10,
+            "basis_points": 5000
+          },
+          "i05": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i06": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i07": {
+            "eligible": 30,
+            "reached": 14,
+            "basis_points": 4666
+          },
+          "i08": {
+            "eligible": 42,
+            "reached": 19,
+            "basis_points": 4523
+          },
+          "i09": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i10": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i11": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i12": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i13": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i14": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i15": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i16": {
+            "eligible": 38,
+            "reached": 18,
+            "basis_points": 4736
+          },
+          "i17": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i18": {
+            "eligible": 4,
+            "reached": 2,
+            "basis_points": 5000
+          },
+          "i19": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i20": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i21": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i22": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i23": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i24": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i25": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i26": {
+            "eligible": 36,
+            "reached": 17,
+            "basis_points": 4722
+          },
+          "i27": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i28": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i29": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i30": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i31": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i32": {
+            "eligible": 20,
+            "reached": 10,
+            "basis_points": 5000
+          },
+          "i33": {
+            "eligible": 31,
+            "reached": 14,
+            "basis_points": 4516
+          },
+          "i34": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i35": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i36": {
+            "eligible": 4,
+            "reached": 2,
+            "basis_points": 5000
+          },
+          "i37": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i38": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i39": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i40": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i41": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i42": {
+            "eligible": 30,
+            "reached": 14,
+            "basis_points": 4666
+          },
+          "i43": {
+            "eligible": 47,
+            "reached": 22,
+            "basis_points": 4680
+          },
+          "i44": {
+            "eligible": 40,
+            "reached": 19,
+            "basis_points": 4750
+          },
+          "i45": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i46": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i47": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i48": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          },
+          "i49": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 2.145449
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4516,
+          "bound": 4516,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 5045,
+          "bound": 5045,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 396,
+        "variables": 3644,
+        "build_seconds": 0.044332,
+        "coverage_upper_bound_bp": 4516
+      },
+      "seconds": 2.293349,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 4,
+      "student_count": 1000,
+      "option_count": 8
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "a1bb4dd3cf8ecaa0f71a4ab2946c9f70fda2f401f993e8fb4fb78195ca51fb0d",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a2",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4500,
+        "travel_minutes": 5235,
+        "local_count": 162,
+        "coverage": {
+          "i00": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i01": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i02": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i03": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i04": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i05": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i06": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i07": {
+            "eligible": 31,
+            "reached": 14,
+            "basis_points": 4516
+          },
+          "i08": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i09": {
+            "eligible": 4,
+            "reached": 2,
+            "basis_points": 5000
+          },
+          "i10": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i11": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i12": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i13": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i14": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i15": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i16": {
+            "eligible": 30,
+            "reached": 14,
+            "basis_points": 4666
+          },
+          "i17": {
+            "eligible": 41,
+            "reached": 19,
+            "basis_points": 4634
+          },
+          "i18": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i19": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i20": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i21": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i22": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i23": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i24": {
+            "eligible": 36,
+            "reached": 17,
+            "basis_points": 4722
+          },
+          "i25": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i26": {
+            "eligible": 32,
+            "reached": 15,
+            "basis_points": 4687
+          },
+          "i27": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i28": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i29": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i30": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i31": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i32": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i33": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i34": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i35": {
+            "eligible": 39,
+            "reached": 18,
+            "basis_points": 4615
+          },
+          "i36": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i37": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i38": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i39": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i40": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          },
+          "i41": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i42": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i43": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i44": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i45": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i46": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i47": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i48": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i49": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 2.704707
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4500,
+          "bound": 4500,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 5235,
+          "bound": 5235,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 445,
+        "variables": 4116,
+        "build_seconds": 0.049277,
+        "coverage_upper_bound_bp": 4500
+      },
+      "seconds": 2.884005,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 5,
+      "student_count": 1000,
+      "option_count": 8
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "d69cc4ff0bcbae8ecd54f0dbc7ca64d1492b69c2c85b0381be7668040978cbce",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a2",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4500,
+        "travel_minutes": 5425,
+        "local_count": 160,
+        "coverage": {
+          "i00": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i01": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i02": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i03": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i04": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          },
+          "i05": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i06": {
+            "eligible": 39,
+            "reached": 19,
+            "basis_points": 4871
+          },
+          "i07": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i08": {
+            "eligible": 32,
+            "reached": 15,
+            "basis_points": 4687
+          },
+          "i09": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i10": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i11": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i12": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i13": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i14": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i15": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i16": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i17": {
+            "eligible": 41,
+            "reached": 19,
+            "basis_points": 4634
+          },
+          "i18": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i19": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i20": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i21": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i22": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i23": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i24": {
+            "eligible": 32,
+            "reached": 15,
+            "basis_points": 4687
+          },
+          "i25": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i26": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i27": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i28": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i29": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i30": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i31": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i32": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i33": {
+            "eligible": 34,
+            "reached": 16,
+            "basis_points": 4705
+          },
+          "i34": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i35": {
+            "eligible": 29,
+            "reached": 14,
+            "basis_points": 4827
+          },
+          "i36": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i37": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i38": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i39": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i40": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i41": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i42": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i43": {
+            "eligible": 29,
+            "reached": 14,
+            "basis_points": 4827
+          },
+          "i44": {
+            "eligible": 36,
+            "reached": 17,
+            "basis_points": 4722
+          },
+          "i45": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i46": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i47": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i48": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i49": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 4.269693
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4500,
+          "bound": 4500,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 5425,
+          "bound": 5425,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 485,
+        "variables": 5070,
+        "build_seconds": 0.06384,
+        "coverage_upper_bound_bp": 4500
+      },
+      "seconds": 4.464819,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 6,
+      "student_count": 1000,
+      "option_count": 8
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "5a391fd4d0e39e92607b0c7f86560162bf65de83a9837a95735a66e59a39c699",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a1",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4500,
+        "travel_minutes": 5235,
+        "local_count": 162,
+        "coverage": {
+          "i00": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i01": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i02": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i03": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i04": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i05": {
+            "eligible": 26,
+            "reached": 13,
+            "basis_points": 5000
+          },
+          "i06": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i07": {
+            "eligible": 40,
+            "reached": 18,
+            "basis_points": 4500
+          },
+          "i08": {
+            "eligible": 32,
+            "reached": 15,
+            "basis_points": 4687
+          },
+          "i09": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i10": {
+            "eligible": 11,
+            "reached": 6,
+            "basis_points": 5454
+          },
+          "i11": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i12": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i13": {
+            "eligible": 30,
+            "reached": 14,
+            "basis_points": 4666
+          },
+          "i14": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i15": {
+            "eligible": 29,
+            "reached": 15,
+            "basis_points": 5172
+          },
+          "i16": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i17": {
+            "eligible": 40,
+            "reached": 18,
+            "basis_points": 4500
+          },
+          "i18": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i19": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i20": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i21": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i22": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i23": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i24": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i25": {
+            "eligible": 39,
+            "reached": 18,
+            "basis_points": 4615
+          },
+          "i26": {
+            "eligible": 32,
+            "reached": 15,
+            "basis_points": 4687
+          },
+          "i27": {
+            "eligible": 4,
+            "reached": 2,
+            "basis_points": 5000
+          },
+          "i28": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i29": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i30": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i31": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i32": {
+            "eligible": 23,
+            "reached": 11,
+            "basis_points": 4782
+          },
+          "i33": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i34": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i35": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i36": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i37": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i38": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i39": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i40": {
+            "eligible": 20,
+            "reached": 12,
+            "basis_points": 6000
+          },
+          "i41": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i42": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i43": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i44": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i45": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i46": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i47": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i48": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i49": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 2.791232
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4500,
+          "bound": 4500,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 5235,
+          "bound": 5235,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 455,
+        "variables": 4217,
+        "build_seconds": 0.053552,
+        "coverage_upper_bound_bp": 4500
+      },
+      "seconds": 2.956279,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 7,
+      "student_count": 1000,
+      "option_count": 8
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "f19cee6b3f8a3f4821880478d77d15c7b701f0cdf10077d97b6c28abee13a981",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a1",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4516,
+        "travel_minutes": 5520,
+        "local_count": 159,
+        "coverage": {
+          "i00": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i01": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i02": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i03": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i04": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i05": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i06": {
+            "eligible": 29,
+            "reached": 14,
+            "basis_points": 4827
+          },
+          "i07": {
+            "eligible": 38,
+            "reached": 18,
+            "basis_points": 4736
+          },
+          "i08": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i09": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i10": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i11": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i12": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i13": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i14": {
+            "eligible": 23,
+            "reached": 11,
+            "basis_points": 4782
+          },
+          "i15": {
+            "eligible": 30,
+            "reached": 14,
+            "basis_points": 4666
+          },
+          "i16": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i17": {
+            "eligible": 43,
+            "reached": 20,
+            "basis_points": 4651
+          },
+          "i18": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i19": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i20": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i21": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i22": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i23": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i24": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i25": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i26": {
+            "eligible": 29,
+            "reached": 14,
+            "basis_points": 4827
+          },
+          "i27": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i28": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i29": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i30": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i31": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i32": {
+            "eligible": 24,
+            "reached": 11,
+            "basis_points": 4583
+          },
+          "i33": {
+            "eligible": 31,
+            "reached": 14,
+            "basis_points": 4516
+          },
+          "i34": {
+            "eligible": 40,
+            "reached": 19,
+            "basis_points": 4750
+          },
+          "i35": {
+            "eligible": 38,
+            "reached": 18,
+            "basis_points": 4736
+          },
+          "i36": {
+            "eligible": 3,
+            "reached": 2,
+            "basis_points": 6666
+          },
+          "i37": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i38": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i39": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i40": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i41": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i42": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i43": {
+            "eligible": 36,
+            "reached": 17,
+            "basis_points": 4722
+          },
+          "i44": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i45": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i46": {
+            "eligible": 9,
+            "reached": 5,
+            "basis_points": 5555
+          },
+          "i47": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i48": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i49": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 3.29883
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4516,
+          "bound": 4516,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 5520,
+          "bound": 5520,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 460,
+        "variables": 4541,
+        "build_seconds": 0.052695,
+        "coverage_upper_bound_bp": 4516
+      },
+      "seconds": 3.470493,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 8,
+      "student_count": 1000,
+      "option_count": 8
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "6072dff30e198bd91491ce2fd2725d7bc77cbc94a3bf3712401d981baa74e0b8",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a2",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4482,
+        "travel_minutes": 5330,
+        "local_count": 161,
+        "coverage": {
+          "i00": {
+            "eligible": 4,
+            "reached": 2,
+            "basis_points": 5000
+          },
+          "i01": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i02": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          },
+          "i03": {
+            "eligible": 15,
+            "reached": 7,
+            "basis_points": 4666
+          },
+          "i04": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i05": {
+            "eligible": 32,
+            "reached": 15,
+            "basis_points": 4687
+          },
+          "i06": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i07": {
+            "eligible": 30,
+            "reached": 14,
+            "basis_points": 4666
+          },
+          "i08": {
+            "eligible": 43,
+            "reached": 20,
+            "basis_points": 4651
+          },
+          "i09": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i10": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i11": {
+            "eligible": 19,
+            "reached": 10,
+            "basis_points": 5263
+          },
+          "i12": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i13": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i14": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i15": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i16": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i17": {
+            "eligible": 41,
+            "reached": 19,
+            "basis_points": 4634
+          },
+          "i18": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i19": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i20": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i21": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i22": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i23": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i24": {
+            "eligible": 29,
+            "reached": 13,
+            "basis_points": 4482
+          },
+          "i25": {
+            "eligible": 29,
+            "reached": 13,
+            "basis_points": 4482
+          },
+          "i26": {
+            "eligible": 38,
+            "reached": 18,
+            "basis_points": 4736
+          },
+          "i27": {
+            "eligible": 3,
+            "reached": 2,
+            "basis_points": 6666
+          },
+          "i28": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i29": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i30": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          },
+          "i31": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i32": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i33": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i34": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i35": {
+            "eligible": 37,
+            "reached": 17,
+            "basis_points": 4594
+          },
+          "i36": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i37": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i38": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i39": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i40": {
+            "eligible": 17,
+            "reached": 8,
+            "basis_points": 4705
+          },
+          "i41": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i42": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i43": {
+            "eligible": 33,
+            "reached": 15,
+            "basis_points": 4545
+          },
+          "i44": {
+            "eligible": 31,
+            "reached": 14,
+            "basis_points": 4516
+          },
+          "i45": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i46": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i47": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i48": {
+            "eligible": 22,
+            "reached": 10,
+            "basis_points": 4545
+          },
+          "i49": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 2.886756
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4482,
+          "bound": 4482,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 5330,
+          "bound": 5330,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 454,
+        "variables": 4352,
+        "build_seconds": 0.051943,
+        "coverage_upper_bound_bp": 4482
+      },
+      "seconds": 3.06691,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 9,
+      "student_count": 1000,
+      "option_count": 8
+    },
+    {
+      "engine_version": "equiplan-v1/1.0.0",
+      "snapshot_hash": "b1cc952c46bff304054f897f467e58ccf7ab5a924a0c103869e36c175a67a499",
+      "policy": "balanced",
+      "status": "PROVEN",
+      "optimality_proven": true,
+      "maximum_feasible_allocations": 475,
+      "participation_floor": 452,
+      "forced_option": null,
+      "forced_max": null,
+      "chosen_options": [
+        "a2",
+        "b1",
+        "c2",
+        "d1"
+      ],
+      "metrics": {
+        "allocations": 475,
+        "unique_students": 475,
+        "institutions_reached": 50,
+        "targeted_institutions": 50,
+        "min_coverage_bp": 4489,
+        "travel_minutes": 6375,
+        "local_count": 150,
+        "coverage": {
+          "i00": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i01": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i02": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i03": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i04": {
+            "eligible": 30,
+            "reached": 14,
+            "basis_points": 4666
+          },
+          "i05": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i06": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i07": {
+            "eligible": 21,
+            "reached": 10,
+            "basis_points": 4761
+          },
+          "i08": {
+            "eligible": 49,
+            "reached": 22,
+            "basis_points": 4489
+          },
+          "i09": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i10": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i11": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i12": {
+            "eligible": 10,
+            "reached": 5,
+            "basis_points": 5000
+          },
+          "i13": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          },
+          "i14": {
+            "eligible": 18,
+            "reached": 9,
+            "basis_points": 5000
+          },
+          "i15": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i16": {
+            "eligible": 25,
+            "reached": 12,
+            "basis_points": 4800
+          },
+          "i17": {
+            "eligible": 38,
+            "reached": 18,
+            "basis_points": 4736
+          },
+          "i18": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i19": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i20": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i21": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i22": {
+            "eligible": 26,
+            "reached": 12,
+            "basis_points": 4615
+          },
+          "i23": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i24": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i25": {
+            "eligible": 27,
+            "reached": 13,
+            "basis_points": 4814
+          },
+          "i26": {
+            "eligible": 31,
+            "reached": 14,
+            "basis_points": 4516
+          },
+          "i27": {
+            "eligible": 7,
+            "reached": 4,
+            "basis_points": 5714
+          },
+          "i28": {
+            "eligible": 13,
+            "reached": 6,
+            "basis_points": 4615
+          },
+          "i29": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i30": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i31": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          },
+          "i32": {
+            "eligible": 29,
+            "reached": 14,
+            "basis_points": 4827
+          },
+          "i33": {
+            "eligible": 31,
+            "reached": 14,
+            "basis_points": 4516
+          },
+          "i34": {
+            "eligible": 36,
+            "reached": 17,
+            "basis_points": 4722
+          },
+          "i35": {
+            "eligible": 35,
+            "reached": 16,
+            "basis_points": 4571
+          },
+          "i36": {
+            "eligible": 6,
+            "reached": 3,
+            "basis_points": 5000
+          },
+          "i37": {
+            "eligible": 11,
+            "reached": 5,
+            "basis_points": 4545
+          },
+          "i38": {
+            "eligible": 12,
+            "reached": 6,
+            "basis_points": 5000
+          },
+          "i39": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i40": {
+            "eligible": 19,
+            "reached": 9,
+            "basis_points": 4736
+          },
+          "i41": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i42": {
+            "eligible": 30,
+            "reached": 14,
+            "basis_points": 4666
+          },
+          "i43": {
+            "eligible": 32,
+            "reached": 15,
+            "basis_points": 4687
+          },
+          "i44": {
+            "eligible": 28,
+            "reached": 13,
+            "basis_points": 4642
+          },
+          "i45": {
+            "eligible": 5,
+            "reached": 3,
+            "basis_points": 6000
+          },
+          "i46": {
+            "eligible": 8,
+            "reached": 4,
+            "basis_points": 5000
+          },
+          "i47": {
+            "eligible": 14,
+            "reached": 7,
+            "basis_points": 5000
+          },
+          "i48": {
+            "eligible": 16,
+            "reached": 8,
+            "basis_points": 5000
+          },
+          "i49": {
+            "eligible": 20,
+            "reached": 9,
+            "basis_points": 4500
+          }
+        }
+      },
+      "objective_proof": [
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475.0,
+          "solver_seconds": 3.014243
+        },
+        {
+          "stage": "min_coverage_bp",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 4489,
+          "bound": 4489,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "allocations",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "travel_minutes",
+          "sense": "min",
+          "status": "OPTIMAL",
+          "value": 6375,
+          "bound": 6375,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        },
+        {
+          "stage": "unique_students",
+          "sense": "max",
+          "status": "OPTIMAL",
+          "value": 475,
+          "bound": 475,
+          "proof_kind": "analytical_bound",
+          "solver_seconds": 0.0
+        }
+      ],
+      "violations": [],
+      "model": {
+        "formulation": "group_patterns",
+        "equivalence_groups": 448,
+        "variables": 4226,
+        "build_seconds": 0.049333,
+        "coverage_upper_bound_bp": 4489
+      },
+      "seconds": 3.187222,
+      "time_budget_s": 10.0,
+      "dataset": "extended",
+      "seed": 10,
+      "student_count": 1000,
+      "option_count": 8
+    }
+  ],
+  "legacy_example": {
+    "engine_version": "equiplan-v1/1.0.0",
+    "snapshot_hash": "4ecf7050fad4f0e48a8c3b3247572fc1d5bf7e9d9aa37d550757b105c484905b",
+    "policy": "balanced",
+    "status": "PROVEN",
+    "optimality_proven": true,
+    "maximum_feasible_allocations": 520,
+    "participation_floor": 494,
+    "forced_option": null,
+    "forced_max": null,
+    "chosen_options": [
+      "A1",
+      "B1",
+      "C2"
+    ],
+    "allocations": [
+      [
+        "S00-00",
+        "A1"
+      ],
+      [
+        "S00-01",
+        "A1"
+      ],
+      [
+        "S00-05",
+        "A1"
+      ],
+      [
+        "S00-06",
+        "A1"
+      ],
+      [
+        "S00-07",
+        "A1"
+      ],
+      [
+        "S00-09",
+        "A1"
+      ],
+      [
+        "S00-10",
+        "A1"
+      ],
+      [
+        "S00-15",
+        "A1"
+      ],
+      [
+        "S00-16",
+        "A1"
+      ],
+      [
+        "S00-17",
+        "A1"
+      ],
+      [
+        "S00-18",
+        "A1"
+      ],
+      [
+        "S00-19",
+        "A1"
+      ],
+      [
+        "S01-00",
+        "C2"
+      ],
+      [
+        "S01-03",
+        "C2"
+      ],
+      [
+        "S01-06",
+        "C2"
+      ],
+      [
+        "S01-07",
+        "C2"
+      ],
+      [
+        "S01-10",
+        "C2"
+      ],
+      [
+        "S01-12",
+        "C2"
+      ],
+      [
+        "S01-14",
+        "C2"
+      ],
+      [
+        "S01-17",
+        "C2"
+      ],
+      [
+        "S01-19",
+        "C2"
+      ],
+      [
+        "S02-00",
+        "C2"
+      ],
+      [
+        "S02-06",
+        "C2"
+      ],
+      [
+        "S02-07",
+        "C2"
+      ],
+      [
+        "S02-08",
+        "C2"
+      ],
+      [
+        "S02-09",
+        "C2"
+      ],
+      [
+        "S02-11",
+        "C2"
+      ],
+      [
+        "S02-12",
+        "C2"
+      ],
+      [
+        "S02-17",
+        "C2"
+      ],
+      [
+        "S02-19",
+        "C2"
+      ],
+      [
+        "S03-00",
+        "C2"
+      ],
+      [
+        "S03-01",
+        "C2"
+      ],
+      [
+        "S03-02",
+        "C2"
+      ],
+      [
+        "S03-03",
+        "C2"
+      ],
+      [
+        "S03-05",
+        "C2"
+      ],
+      [
+        "S03-08",
+        "C2"
+      ],
+      [
+        "S03-09",
+        "C2"
+      ],
+      [
+        "S03-10",
+        "C2"
+      ],
+      [
+        "S03-12",
+        "C2"
+      ],
+      [
+        "S03-14",
+        "C2"
+      ],
+      [
+        "S03-15",
+        "C2"
+      ],
+      [
+        "S03-17",
+        "C2"
+      ],
+      [
+        "S03-18",
+        "C2"
+      ],
+      [
+        "S03-19",
+        "C2"
+      ],
+      [
+        "S04-00",
+        "C2"
+      ],
+      [
+        "S04-01",
+        "C2"
+      ],
+      [
+        "S04-02",
+        "C2"
+      ],
+      [
+        "S04-03",
+        "C2"
+      ],
+      [
+        "S04-04",
+        "C2"
+      ],
+      [
+        "S04-07",
+        "C2"
+      ],
+      [
+        "S04-08",
+        "C2"
+      ],
+      [
+        "S04-09",
+        "C2"
+      ],
+      [
+        "S04-10",
+        "C2"
+      ],
+      [
+        "S04-11",
+        "C2"
+      ],
+      [
+        "S04-12",
+        "C2"
+      ],
+      [
+        "S04-13",
+        "C2"
+      ],
+      [
+        "S04-14",
+        "C2"
+      ],
+      [
+        "S04-16",
+        "C2"
+      ],
+      [
+        "S04-17",
+        "C2"
+      ],
+      [
+        "S04-18",
+        "C2"
+      ],
+      [
+        "S05-00",
+        "C2"
+      ],
+      [
+        "S05-01",
+        "A1"
+      ],
+      [
+        "S05-02",
+        "A1"
+      ],
+      [
+        "S05-04",
+        "A1"
+      ],
+      [
+        "S05-05",
+        "C2"
+      ],
+      [
+        "S05-06",
+        "A1"
+      ],
+      [
+        "S05-07",
+        "C2"
+      ],
+      [
+        "S05-08",
+        "C2"
+      ],
+      [
+        "S05-09",
+        "C2"
+      ],
+      [
+        "S05-10",
+        "A1"
+      ],
+      [
+        "S05-11",
+        "A1"
+      ],
+      [
+        "S05-12",
+        "A1"
+      ],
+      [
+        "S05-13",
+        "A1"
+      ],
+      [
+        "S05-14",
+        "C2"
+      ],
+      [
+        "S05-16",
+        "A1"
+      ],
+      [
+        "S05-17",
+        "A1"
+      ],
+      [
+        "S05-18",
+        "C2"
+      ],
+      [
+        "S05-19",
+        "A1"
+      ],
+      [
+        "S06-00",
+        "C2"
+      ],
+      [
+        "S06-01",
+        "C2"
+      ],
+      [
+        "S06-02",
+        "C2"
+      ],
+      [
+        "S06-03",
+        "C2"
+      ],
+      [
+        "S06-04",
+        "C2"
+      ],
+      [
+        "S06-05",
+        "C2"
+      ],
+      [
+        "S06-07",
+        "C2"
+      ],
+      [
+        "S06-08",
+        "C2"
+      ],
+      [
+        "S06-10",
+        "C2"
+      ],
+      [
+        "S06-12",
+        "C2"
+      ],
+      [
+        "S06-13",
+        "C2"
+      ],
+      [
+        "S06-15",
+        "C2"
+      ],
+      [
+        "S06-16",
+        "C2"
+      ],
+      [
+        "S06-17",
+        "C2"
+      ],
+      [
+        "S07-00",
+        "C2"
+      ],
+      [
+        "S07-01",
+        "C2"
+      ],
+      [
+        "S07-03",
+        "C2"
+      ],
+      [
+        "S07-05",
+        "C2"
+      ],
+      [
+        "S07-06",
+        "C2"
+      ],
+      [
+        "S07-07",
+        "C2"
+      ],
+      [
+        "S07-08",
+        "C2"
+      ],
+      [
+        "S07-10",
+        "C2"
+      ],
+      [
+        "S07-11",
+        "C2"
+      ],
+      [
+        "S07-12",
+        "C2"
+      ],
+      [
+        "S07-14",
+        "C2"
+      ],
+      [
+        "S07-15",
+        "C2"
+      ],
+      [
+        "S07-17",
+        "C2"
+      ],
+      [
+        "S08-02",
+        "C2"
+      ],
+      [
+        "S08-03",
+        "C2"
+      ],
+      [
+        "S08-05",
+        "C2"
+      ],
+      [
+        "S08-06",
+        "C2"
+      ],
+      [
+        "S08-07",
+        "C2"
+      ],
+      [
+        "S08-08",
+        "C2"
+      ],
+      [
+        "S08-10",
+        "C2"
+      ],
+      [
+        "S08-11",
+        "C2"
+      ],
+      [
+        "S08-12",
+        "C2"
+      ],
+      [
+        "S08-14",
+        "C2"
+      ],
+      [
+        "S08-16",
+        "C2"
+      ],
+      [
+        "S08-17",
+        "C2"
+      ],
+      [
+        "S08-18",
+        "C2"
+      ],
+      [
+        "S08-19",
+        "C2"
+      ],
+      [
+        "S09-01",
+        "C2"
+      ],
+      [
+        "S09-02",
+        "C2"
+      ],
+      [
+        "S09-03",
+        "C2"
+      ],
+      [
+        "S09-04",
+        "C2"
+      ],
+      [
+        "S09-05",
+        "C2"
+      ],
+      [
+        "S09-06",
+        "C2"
+      ],
+      [
+        "S09-07",
+        "C2"
+      ],
+      [
+        "S09-09",
+        "C2"
+      ],
+      [
+        "S09-10",
+        "C2"
+      ],
+      [
+        "S09-11",
+        "C2"
+      ],
+      [
+        "S09-12",
+        "C2"
+      ],
+      [
+        "S09-13",
+        "C2"
+      ],
+      [
+        "S09-14",
+        "C2"
+      ],
+      [
+        "S09-15",
+        "C2"
+      ],
+      [
+        "S09-17",
+        "C2"
+      ],
+      [
+        "S10-00",
+        "A1"
+      ],
+      [
+        "S10-01",
+        "A1"
+      ],
+      [
+        "S10-02",
+        "C2"
+      ],
+      [
+        "S10-03",
+        "A1"
+      ],
+      [
+        "S10-04",
+        "A1"
+      ],
+      [
+        "S10-05",
+        "A1"
+      ],
+      [
+        "S10-06",
+        "A1"
+      ],
+      [
+        "S10-07",
+        "A1"
+      ],
+      [
+        "S10-08",
+        "A1"
+      ],
+      [
+        "S10-09",
+        "A1"
+      ],
+      [
+        "S10-11",
+        "A1"
+      ],
+      [
+        "S10-12",
+        "A1"
+      ],
+      [
+        "S10-13",
+        "A1"
+      ],
+      [
+        "S10-14",
+        "A1"
+      ],
+      [
+        "S10-15",
+        "A1"
+      ],
+      [
+        "S10-16",
+        "A1"
+      ],
+      [
+        "S10-19",
+        "A1"
+      ],
+      [
+        "S11-00",
+        "C2"
+      ],
+      [
+        "S11-01",
+        "C2"
+      ],
+      [
+        "S11-03",
+        "C2"
+      ],
+      [
+        "S11-05",
+        "C2"
+      ],
+      [
+        "S11-08",
+        "C2"
+      ],
+      [
+        "S11-10",
+        "C2"
+      ],
+      [
+        "S11-11",
+        "C2"
+      ],
+      [
+        "S11-13",
+        "C2"
+      ],
+      [
+        "S11-15",
+        "C2"
+      ],
+      [
+        "S12-03",
+        "C2"
+      ],
+      [
+        "S12-05",
+        "C2"
+      ],
+      [
+        "S12-06",
+        "C2"
+      ],
+      [
+        "S12-09",
+        "C2"
+      ],
+      [
+        "S12-12",
+        "C2"
+      ],
+      [
+        "S12-13",
+        "C2"
+      ],
+      [
+        "S12-14",
+        "C2"
+      ],
+      [
+        "S12-17",
+        "C2"
+      ],
+      [
+        "S12-18",
+        "C2"
+      ],
+      [
+        "S13-01",
+        "C2"
+      ],
+      [
+        "S13-05",
+        "C2"
+      ],
+      [
+        "S13-07",
+        "C2"
+      ],
+      [
+        "S13-09",
+        "C2"
+      ],
+      [
+        "S13-11",
+        "C2"
+      ],
+      [
+        "S13-13",
+        "C2"
+      ],
+      [
+        "S13-17",
+        "C2"
+      ],
+      [
+        "S13-18",
+        "C2"
+      ],
+      [
+        "S13-19",
+        "C2"
+      ],
+      [
+        "S14-00",
+        "C2"
+      ],
+      [
+        "S14-02",
+        "C2"
+      ],
+      [
+        "S14-06",
+        "C2"
+      ],
+      [
+        "S14-07",
+        "C2"
+      ],
+      [
+        "S14-09",
+        "C2"
+      ],
+      [
+        "S14-10",
+        "C2"
+      ],
+      [
+        "S14-16",
+        "C2"
+      ],
+      [
+        "S14-18",
+        "C2"
+      ],
+      [
+        "S14-19",
+        "C2"
+      ],
+      [
+        "S15-01",
+        "A1"
+      ],
+      [
+        "S15-03",
+        "A1"
+      ],
+      [
+        "S15-04",
+        "A1"
+      ],
+      [
+        "S15-05",
+        "A1"
+      ],
+      [
+        "S15-06",
+        "A1"
+      ],
+      [
+        "S15-08",
+        "A1"
+      ],
+      [
+        "S15-10",
+        "A1"
+      ],
+      [
+        "S15-11",
+        "A1"
+      ],
+      [
+        "S15-12",
+        "A1"
+      ],
+      [
+        "S15-13",
+        "A1"
+      ],
+      [
+        "S15-14",
+        "A1"
+      ],
+      [
+        "S15-15",
+        "A1"
+      ],
+      [
+        "S15-19",
+        "A1"
+      ],
+      [
+        "S16-00",
+        "C2"
+      ],
+      [
+        "S16-05",
+        "C2"
+      ],
+      [
+        "S16-06",
+        "C2"
+      ],
+      [
+        "S16-08",
+        "C2"
+      ],
+      [
+        "S16-09",
+        "C2"
+      ],
+      [
+        "S16-10",
+        "C2"
+      ],
+      [
+        "S16-12",
+        "C2"
+      ],
+      [
+        "S16-16",
+        "C2"
+      ],
+      [
+        "S16-17",
+        "C2"
+      ],
+      [
+        "S17-00",
+        "C2"
+      ],
+      [
+        "S17-01",
+        "C2"
+      ],
+      [
+        "S17-03",
+        "C2"
+      ],
+      [
+        "S17-05",
+        "C2"
+      ],
+      [
+        "S17-07",
+        "C2"
+      ],
+      [
+        "S17-08",
+        "C2"
+      ],
+      [
+        "S17-12",
+        "C2"
+      ],
+      [
+        "S17-15",
+        "C2"
+      ],
+      [
+        "S17-19",
+        "C2"
+      ],
+      [
+        "S18-00",
+        "B1"
+      ],
+      [
+        "S18-02",
+        "B1"
+      ],
+      [
+        "S18-05",
+        "B1"
+      ],
+      [
+        "S18-06",
+        "C2"
+      ],
+      [
+        "S18-07",
+        "C2"
+      ],
+      [
+        "S18-10",
+        "C2"
+      ],
+      [
+        "S18-11",
+        "C2"
+      ],
+      [
+        "S18-12",
+        "C2"
+      ],
+      [
+        "S18-14",
+        "C2"
+      ],
+      [
+        "S19-01",
+        "B1"
+      ],
+      [
+        "S19-05",
+        "B1"
+      ],
+      [
+        "S19-07",
+        "B1"
+      ],
+      [
+        "S19-08",
+        "B1"
+      ],
+      [
+        "S19-09",
+        "B1"
+      ],
+      [
+        "S19-12",
+        "B1"
+      ],
+      [
+        "S19-13",
+        "B1"
+      ],
+      [
+        "S19-16",
+        "B1"
+      ],
+      [
+        "S19-18",
+        "B1"
+      ],
+      [
+        "S20-01",
+        "A1"
+      ],
+      [
+        "S20-02",
+        "A1"
+      ],
+      [
+        "S20-03",
+        "A1"
+      ],
+      [
+        "S20-05",
+        "A1"
+      ],
+      [
+        "S20-06",
+        "A1"
+      ],
+      [
+        "S20-07",
+        "A1"
+      ],
+      [
+        "S20-08",
+        "A1"
+      ],
+      [
+        "S20-09",
+        "A1"
+      ],
+      [
+        "S20-10",
+        "A1"
+      ],
+      [
+        "S20-13",
+        "A1"
+      ],
+      [
+        "S20-17",
+        "A1"
+      ],
+      [
+        "S20-19",
+        "A1"
+      ],
+      [
+        "S21-03",
+        "B1"
+      ],
+      [
+        "S21-04",
+        "B1"
+      ],
+      [
+        "S21-07",
+        "B1"
+      ],
+      [
+        "S21-08",
+        "B1"
+      ],
+      [
+        "S21-11",
+        "B1"
+      ],
+      [
+        "S21-13",
+        "B1"
+      ],
+      [
+        "S21-15",
+        "B1"
+      ],
+      [
+        "S21-16",
+        "B1"
+      ],
+      [
+        "S21-17",
+        "B1"
+      ],
+      [
+        "S22-01",
+        "B1"
+      ],
+      [
+        "S22-03",
+        "B1"
+      ],
+      [
+        "S22-04",
+        "B1"
+      ],
+      [
+        "S22-05",
+        "B1"
+      ],
+      [
+        "S22-06",
+        "B1"
+      ],
+      [
+        "S22-07",
+        "B1"
+      ],
+      [
+        "S22-10",
+        "B1"
+      ],
+      [
+        "S22-15",
+        "B1"
+      ],
+      [
+        "S22-16",
+        "B1"
+      ],
+      [
+        "S23-01",
+        "B1"
+      ],
+      [
+        "S23-05",
+        "B1"
+      ],
+      [
+        "S23-06",
+        "B1"
+      ],
+      [
+        "S23-08",
+        "B1"
+      ],
+      [
+        "S23-09",
+        "B1"
+      ],
+      [
+        "S23-15",
+        "B1"
+      ],
+      [
+        "S23-16",
+        "B1"
+      ],
+      [
+        "S23-17",
+        "B1"
+      ],
+      [
+        "S23-18",
+        "B1"
+      ],
+      [
+        "S24-00",
+        "B1"
+      ],
+      [
+        "S24-01",
+        "B1"
+      ],
+      [
+        "S24-07",
+        "B1"
+      ],
+      [
+        "S24-08",
+        "B1"
+      ],
+      [
+        "S24-09",
+        "B1"
+      ],
+      [
+        "S24-14",
+        "B1"
+      ],
+      [
+        "S24-15",
+        "B1"
+      ],
+      [
+        "S24-17",
+        "B1"
+      ],
+      [
+        "S24-19",
+        "B1"
+      ],
+      [
+        "S25-00",
+        "A1"
+      ],
+      [
+        "S25-03",
+        "A1"
+      ],
+      [
+        "S25-04",
+        "A1"
+      ],
+      [
+        "S25-05",
+        "A1"
+      ],
+      [
+        "S25-06",
+        "A1"
+      ],
+      [
+        "S25-07",
+        "A1"
+      ],
+      [
+        "S25-08",
+        "A1"
+      ],
+      [
+        "S25-09",
+        "A1"
+      ],
+      [
+        "S25-10",
+        "A1"
+      ],
+      [
+        "S25-11",
+        "A1"
+      ],
+      [
+        "S25-13",
+        "A1"
+      ],
+      [
+        "S25-14",
+        "A1"
+      ],
+      [
+        "S25-17",
+        "A1"
+      ],
+      [
+        "S25-19",
+        "A1"
+      ],
+      [
+        "S26-01",
+        "B1"
+      ],
+      [
+        "S26-02",
+        "B1"
+      ],
+      [
+        "S26-04",
+        "B1"
+      ],
+      [
+        "S26-06",
+        "B1"
+      ],
+      [
+        "S26-11",
+        "B1"
+      ],
+      [
+        "S26-12",
+        "B1"
+      ],
+      [
+        "S26-13",
+        "B1"
+      ],
+      [
+        "S26-14",
+        "B1"
+      ],
+      [
+        "S26-17",
+        "B1"
+      ],
+      [
+        "S27-00",
+        "B1"
+      ],
+      [
+        "S27-02",
+        "B1"
+      ],
+      [
+        "S27-04",
+        "B1"
+      ],
+      [
+        "S27-05",
+        "B1"
+      ],
+      [
+        "S27-06",
+        "B1"
+      ],
+      [
+        "S27-08",
+        "B1"
+      ],
+      [
+        "S27-11",
+        "B1"
+      ],
+      [
+        "S27-13",
+        "B1"
+      ],
+      [
+        "S27-16",
+        "B1"
+      ],
+      [
+        "S28-00",
+        "B1"
+      ],
+      [
+        "S28-03",
+        "B1"
+      ],
+      [
+        "S28-04",
+        "B1"
+      ],
+      [
+        "S28-06",
+        "B1"
+      ],
+      [
+        "S28-08",
+        "B1"
+      ],
+      [
+        "S28-10",
+        "B1"
+      ],
+      [
+        "S28-11",
+        "B1"
+      ],
+      [
+        "S28-14",
+        "B1"
+      ],
+      [
+        "S28-17",
+        "B1"
+      ],
+      [
+        "S29-00",
+        "B1"
+      ],
+      [
+        "S29-01",
+        "B1"
+      ],
+      [
+        "S29-06",
+        "B1"
+      ],
+      [
+        "S29-07",
+        "B1"
+      ],
+      [
+        "S29-08",
+        "B1"
+      ],
+      [
+        "S29-10",
+        "B1"
+      ],
+      [
+        "S29-11",
+        "B1"
+      ],
+      [
+        "S29-13",
+        "B1"
+      ],
+      [
+        "S29-15",
+        "B1"
+      ],
+      [
+        "S30-01",
+        "A1"
+      ],
+      [
+        "S30-02",
+        "A1"
+      ],
+      [
+        "S30-07",
+        "A1"
+      ],
+      [
+        "S30-09",
+        "A1"
+      ],
+      [
+        "S30-10",
+        "A1"
+      ],
+      [
+        "S30-14",
+        "A1"
+      ],
+      [
+        "S30-16",
+        "A1"
+      ],
+      [
+        "S30-17",
+        "A1"
+      ],
+      [
+        "S30-18",
+        "A1"
+      ],
+      [
+        "S30-19",
+        "A1"
+      ],
+      [
+        "S31-00",
+        "C2"
+      ],
+      [
+        "S31-03",
+        "B1"
+      ],
+      [
+        "S31-04",
+        "C2"
+      ],
+      [
+        "S31-05",
+        "C2"
+      ],
+      [
+        "S31-07",
+        "B1"
+      ],
+      [
+        "S31-09",
+        "B1"
+      ],
+      [
+        "S31-11",
+        "B1"
+      ],
+      [
+        "S31-12",
+        "B1"
+      ],
+      [
+        "S31-16",
+        "C2"
+      ],
+      [
+        "S32-00",
+        "B1"
+      ],
+      [
+        "S32-02",
+        "B1"
+      ],
+      [
+        "S32-03",
+        "B1"
+      ],
+      [
+        "S32-07",
+        "B1"
+      ],
+      [
+        "S32-08",
+        "B1"
+      ],
+      [
+        "S32-09",
+        "B1"
+      ],
+      [
+        "S32-10",
+        "B1"
+      ],
+      [
+        "S32-11",
+        "B1"
+      ],
+      [
+        "S32-12",
+        "B1"
+      ],
+      [
+        "S33-00",
+        "B1"
+      ],
+      [
+        "S33-01",
+        "B1"
+      ],
+      [
+        "S33-04",
+        "B1"
+      ],
+      [
+        "S33-05",
+        "B1"
+      ],
+      [
+        "S33-10",
+        "B1"
+      ],
+      [
+        "S33-11",
+        "B1"
+      ],
+      [
+        "S33-13",
+        "B1"
+      ],
+      [
+        "S33-14",
+        "B1"
+      ],
+      [
+        "S33-17",
+        "B1"
+      ],
+      [
+        "S34-00",
+        "B1"
+      ],
+      [
+        "S34-01",
+        "B1"
+      ],
+      [
+        "S34-02",
+        "B1"
+      ],
+      [
+        "S34-06",
+        "B1"
+      ],
+      [
+        "S34-07",
+        "B1"
+      ],
+      [
+        "S34-10",
+        "B1"
+      ],
+      [
+        "S34-11",
+        "B1"
+      ],
+      [
+        "S34-18",
+        "B1"
+      ],
+      [
+        "S34-19",
+        "B1"
+      ],
+      [
+        "S35-02",
+        "A1"
+      ],
+      [
+        "S35-05",
+        "A1"
+      ],
+      [
+        "S35-07",
+        "A1"
+      ],
+      [
+        "S35-09",
+        "A1"
+      ],
+      [
+        "S35-11",
+        "A1"
+      ],
+      [
+        "S35-12",
+        "A1"
+      ],
+      [
+        "S35-13",
+        "A1"
+      ],
+      [
+        "S35-16",
+        "A1"
+      ],
+      [
+        "S35-18",
+        "A1"
+      ],
+      [
+        "S35-19",
+        "A1"
+      ],
+      [
+        "S36-00",
+        "C2"
+      ],
+      [
+        "S36-01",
+        "B1"
+      ],
+      [
+        "S36-08",
+        "B1"
+      ],
+      [
+        "S36-10",
+        "B1"
+      ],
+      [
+        "S36-12",
+        "B1"
+      ],
+      [
+        "S36-14",
+        "B1"
+      ],
+      [
+        "S36-15",
+        "B1"
+      ],
+      [
+        "S36-17",
+        "B1"
+      ],
+      [
+        "S36-19",
+        "B1"
+      ],
+      [
+        "S37-00",
+        "B1"
+      ],
+      [
+        "S37-02",
+        "B1"
+      ],
+      [
+        "S37-03",
+        "B1"
+      ],
+      [
+        "S37-04",
+        "B1"
+      ],
+      [
+        "S37-06",
+        "B1"
+      ],
+      [
+        "S37-13",
+        "B1"
+      ],
+      [
+        "S37-14",
+        "B1"
+      ],
+      [
+        "S37-15",
+        "B1"
+      ],
+      [
+        "S37-19",
+        "B1"
+      ],
+      [
+        "S38-00",
+        "B1"
+      ],
+      [
+        "S38-02",
+        "B1"
+      ],
+      [
+        "S38-03",
+        "B1"
+      ],
+      [
+        "S38-04",
+        "B1"
+      ],
+      [
+        "S38-05",
+        "B1"
+      ],
+      [
+        "S38-06",
+        "B1"
+      ],
+      [
+        "S38-07",
+        "B1"
+      ],
+      [
+        "S38-09",
+        "B1"
+      ],
+      [
+        "S38-11",
+        "B1"
+      ],
+      [
+        "S39-01",
+        "B1"
+      ],
+      [
+        "S39-02",
+        "B1"
+      ],
+      [
+        "S39-03",
+        "B1"
+      ],
+      [
+        "S39-04",
+        "B1"
+      ],
+      [
+        "S39-07",
+        "B1"
+      ],
+      [
+        "S39-09",
+        "B1"
+      ],
+      [
+        "S39-10",
+        "B1"
+      ],
+      [
+        "S39-15",
+        "B1"
+      ],
+      [
+        "S39-19",
+        "B1"
+      ],
+      [
+        "S40-00",
+        "A1"
+      ],
+      [
+        "S40-03",
+        "A1"
+      ],
+      [
+        "S40-04",
+        "A1"
+      ],
+      [
+        "S40-05",
+        "A1"
+      ],
+      [
+        "S40-09",
+        "A1"
+      ],
+      [
+        "S40-10",
+        "A1"
+      ],
+      [
+        "S40-11",
+        "A1"
+      ],
+      [
+        "S40-12",
+        "A1"
+      ],
+      [
+        "S40-14",
+        "A1"
+      ],
+      [
+        "S40-15",
+        "A1"
+      ],
+      [
+        "S40-16",
+        "A1"
+      ],
+      [
+        "S40-18",
+        "A1"
+      ],
+      [
+        "S40-19",
+        "A1"
+      ],
+      [
+        "S41-00",
+        "B1"
+      ],
+      [
+        "S41-01",
+        "B1"
+      ],
+      [
+        "S41-02",
+        "C2"
+      ],
+      [
+        "S41-03",
+        "B1"
+      ],
+      [
+        "S41-04",
+        "B1"
+      ],
+      [
+        "S41-14",
+        "B1"
+      ],
+      [
+        "S41-15",
+        "B1"
+      ],
+      [
+        "S41-17",
+        "B1"
+      ],
+      [
+        "S41-19",
+        "B1"
+      ],
+      [
+        "S42-00",
+        "B1"
+      ],
+      [
+        "S42-02",
+        "B1"
+      ],
+      [
+        "S42-04",
+        "B1"
+      ],
+      [
+        "S42-06",
+        "B1"
+      ],
+      [
+        "S42-09",
+        "B1"
+      ],
+      [
+        "S42-11",
+        "B1"
+      ],
+      [
+        "S42-12",
+        "B1"
+      ],
+      [
+        "S42-13",
+        "B1"
+      ],
+      [
+        "S42-14",
+        "B1"
+      ],
+      [
+        "S43-00",
+        "B1"
+      ],
+      [
+        "S43-01",
+        "B1"
+      ],
+      [
+        "S43-03",
+        "B1"
+      ],
+      [
+        "S43-04",
+        "B1"
+      ],
+      [
+        "S43-06",
+        "B1"
+      ],
+      [
+        "S43-09",
+        "B1"
+      ],
+      [
+        "S43-10",
+        "B1"
+      ],
+      [
+        "S43-15",
+        "B1"
+      ],
+      [
+        "S43-18",
+        "B1"
+      ],
+      [
+        "S44-01",
+        "B1"
+      ],
+      [
+        "S44-03",
+        "B1"
+      ],
+      [
+        "S44-04",
+        "B1"
+      ],
+      [
+        "S44-05",
+        "B1"
+      ],
+      [
+        "S44-06",
+        "B1"
+      ],
+      [
+        "S44-09",
+        "B1"
+      ],
+      [
+        "S44-10",
+        "B1"
+      ],
+      [
+        "S44-11",
+        "B1"
+      ],
+      [
+        "S44-12",
+        "B1"
+      ],
+      [
+        "S45-00",
+        "A1"
+      ],
+      [
+        "S45-03",
+        "A1"
+      ],
+      [
+        "S45-05",
+        "A1"
+      ],
+      [
+        "S45-06",
+        "A1"
+      ],
+      [
+        "S45-10",
+        "A1"
+      ],
+      [
+        "S45-12",
+        "A1"
+      ],
+      [
+        "S45-13",
+        "A1"
+      ],
+      [
+        "S45-14",
+        "A1"
+      ],
+      [
+        "S45-17",
+        "A1"
+      ],
+      [
+        "S46-02",
+        "B1"
+      ],
+      [
+        "S46-03",
+        "B1"
+      ],
+      [
+        "S46-05",
+        "C2"
+      ],
+      [
+        "S46-06",
+        "B1"
+      ],
+      [
+        "S46-08",
+        "B1"
+      ],
+      [
+        "S46-10",
+        "B1"
+      ],
+      [
+        "S46-12",
+        "B1"
+      ],
+      [
+        "S46-15",
+        "C2"
+      ],
+      [
+        "S46-17",
+        "B1"
+      ],
+      [
+        "S47-00",
+        "B1"
+      ],
+      [
+        "S47-04",
+        "B1"
+      ],
+      [
+        "S47-09",
+        "B1"
+      ],
+      [
+        "S47-11",
+        "B1"
+      ],
+      [
+        "S47-13",
+        "B1"
+      ],
+      [
+        "S47-14",
+        "B1"
+      ],
+      [
+        "S47-16",
+        "B1"
+      ],
+      [
+        "S47-17",
+        "B1"
+      ],
+      [
+        "S47-18",
+        "B1"
+      ],
+      [
+        "S48-00",
+        "B1"
+      ],
+      [
+        "S48-04",
+        "B1"
+      ],
+      [
+        "S48-06",
+        "B1"
+      ],
+      [
+        "S48-07",
+        "B1"
+      ],
+      [
+        "S48-08",
+        "B1"
+      ],
+      [
+        "S48-10",
+        "B1"
+      ],
+      [
+        "S48-11",
+        "B1"
+      ],
+      [
+        "S48-16",
+        "B1"
+      ],
+      [
+        "S48-17",
+        "B1"
+      ],
+      [
+        "S49-01",
+        "B1"
+      ],
+      [
+        "S49-04",
+        "B1"
+      ],
+      [
+        "S49-05",
+        "B1"
+      ],
+      [
+        "S49-06",
+        "B1"
+      ],
+      [
+        "S49-07",
+        "B1"
+      ],
+      [
+        "S49-08",
+        "B1"
+      ],
+      [
+        "S49-12",
+        "B1"
+      ],
+      [
+        "S49-14",
+        "B1"
+      ],
+      [
+        "S49-17",
+        "B1"
+      ]
+    ],
+    "metrics": {
+      "allocations": 520,
+      "unique_students": 520,
+      "institutions_reached": 50,
+      "targeted_institutions": 50,
+      "min_coverage_bp": 4500,
+      "travel_minutes": 0,
+      "local_count": 120,
+      "coverage": {
+        "I00": {
+          "eligible": 20,
+          "reached": 12,
+          "basis_points": 6000
+        },
+        "I01": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I02": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I03": {
+          "eligible": 20,
+          "reached": 14,
+          "basis_points": 7000
+        },
+        "I04": {
+          "eligible": 20,
+          "reached": 16,
+          "basis_points": 8000
+        },
+        "I05": {
+          "eligible": 20,
+          "reached": 18,
+          "basis_points": 9000
+        },
+        "I06": {
+          "eligible": 20,
+          "reached": 14,
+          "basis_points": 7000
+        },
+        "I07": {
+          "eligible": 20,
+          "reached": 13,
+          "basis_points": 6500
+        },
+        "I08": {
+          "eligible": 20,
+          "reached": 14,
+          "basis_points": 7000
+        },
+        "I09": {
+          "eligible": 20,
+          "reached": 15,
+          "basis_points": 7500
+        },
+        "I10": {
+          "eligible": 20,
+          "reached": 17,
+          "basis_points": 8500
+        },
+        "I11": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I12": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I13": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I14": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I15": {
+          "eligible": 20,
+          "reached": 13,
+          "basis_points": 6500
+        },
+        "I16": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I17": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I18": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I19": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I20": {
+          "eligible": 20,
+          "reached": 12,
+          "basis_points": 6000
+        },
+        "I21": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I22": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I23": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I24": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I25": {
+          "eligible": 20,
+          "reached": 14,
+          "basis_points": 7000
+        },
+        "I26": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I27": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I28": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I29": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I30": {
+          "eligible": 20,
+          "reached": 10,
+          "basis_points": 5000
+        },
+        "I31": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I32": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I33": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I34": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I35": {
+          "eligible": 20,
+          "reached": 10,
+          "basis_points": 5000
+        },
+        "I36": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I37": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I38": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I39": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I40": {
+          "eligible": 20,
+          "reached": 13,
+          "basis_points": 6500
+        },
+        "I41": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I42": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I43": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I44": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I45": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I46": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I47": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I48": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        },
+        "I49": {
+          "eligible": 20,
+          "reached": 9,
+          "basis_points": 4500
+        }
+      }
+    },
+    "objective_proof": [
+      {
+        "stage": "allocations",
+        "sense": "max",
+        "status": "OPTIMAL",
+        "value": 520,
+        "bound": 520.0,
+        "solver_seconds": 0.169601
+      },
+      {
+        "stage": "min_coverage_bp",
+        "sense": "max",
+        "status": "OPTIMAL",
+        "value": 4500,
+        "bound": 4500,
+        "proof_kind": "analytical_bound",
+        "solver_seconds": 0.0
+      },
+      {
+        "stage": "allocations",
+        "sense": "max",
+        "status": "OPTIMAL",
+        "value": 520,
+        "bound": 520,
+        "proof_kind": "analytical_bound",
+        "solver_seconds": 0.0
+      },
+      {
+        "stage": "travel_minutes",
+        "sense": "min",
+        "status": "OPTIMAL",
+        "value": 0,
+        "bound": 0,
+        "proof_kind": "analytical_bound",
+        "solver_seconds": 0.0
+      },
+      {
+        "stage": "unique_students",
+        "sense": "max",
+        "status": "OPTIMAL",
+        "value": 520,
+        "bound": 520,
+        "proof_kind": "analytical_bound",
+        "solver_seconds": 0.0
+      }
+    ],
+    "option_explanations": [
+      {
+        "option_id": "A1",
+        "event_id": "A",
+        "state": "selected",
+        "reason": "included_in_schedule",
+        "feasible_students": 124,
+        "allocated": 120,
+        "capacity": 120,
+        "remaining_capacity": 0,
+        "filter_counts": {
+          "availability_unknown": 61,
+          "feasible": 124,
+          "not_full_duration": 277,
+          "travel_limit": 538
+        },
+        "selected_alternatives": [],
+        "conflicts_with": []
+      },
+      {
+        "option_id": "A2",
+        "event_id": "A",
+        "state": "not_selected",
+        "reason": "other_option_selected_for_event",
+        "feasible_students": 121,
+        "allocated": 0,
+        "capacity": 120,
+        "remaining_capacity": null,
+        "filter_counts": {
+          "availability_unknown": 78,
+          "feasible": 121,
+          "not_full_duration": 274,
+          "travel_limit": 527
+        },
+        "selected_alternatives": [
+          "A1"
+        ],
+        "conflicts_with": []
+      },
+      {
+        "option_id": "B1",
+        "event_id": "B",
+        "state": "selected",
+        "reason": "included_in_schedule",
+        "feasible_students": 662,
+        "allocated": 220,
+        "capacity": 220,
+        "remaining_capacity": 0,
+        "filter_counts": {
+          "availability_unknown": 61,
+          "feasible": 662,
+          "not_full_duration": 277
+        },
+        "selected_alternatives": [],
+        "conflicts_with": []
+      },
+      {
+        "option_id": "B2",
+        "event_id": "B",
+        "state": "not_selected",
+        "reason": "other_option_selected_for_event",
+        "feasible_students": 648,
+        "allocated": 0,
+        "capacity": 220,
+        "remaining_capacity": null,
+        "filter_counts": {
+          "availability_unknown": 78,
+          "feasible": 648,
+          "not_full_duration": 274
+        },
+        "selected_alternatives": [
+          "B1"
+        ],
+        "conflicts_with": []
+      },
+      {
+        "option_id": "C1",
+        "event_id": "C",
+        "state": "not_selected",
+        "reason": "other_option_selected_for_event",
+        "feasible_students": 662,
+        "allocated": 0,
+        "capacity": 180,
+        "remaining_capacity": null,
+        "filter_counts": {
+          "availability_unknown": 61,
+          "feasible": 662,
+          "not_full_duration": 277
+        },
+        "selected_alternatives": [
+          "C2"
+        ],
+        "conflicts_with": [
+          "B1"
+        ]
+      },
+      {
+        "option_id": "C2",
+        "event_id": "C",
+        "state": "selected",
+        "reason": "included_in_schedule",
+        "feasible_students": 751,
+        "allocated": 180,
+        "capacity": 180,
+        "remaining_capacity": 0,
+        "filter_counts": {
+          "availability_unknown": 78,
+          "feasible": 751,
+          "not_full_duration": 171
+        },
+        "selected_alternatives": [],
+        "conflicts_with": []
+      }
+    ],
+    "violations": [],
+    "model": {
+      "formulation": "group_patterns",
+      "equivalence_groups": 299,
+      "variables": 1211,
+      "build_seconds": 0.028441,
+      "coverage_upper_bound_bp": 4500
+    },
+    "seconds": 0.342575,
+    "time_budget_s": 10.0
+  },
+  "summary": {
+    "runs": 11,
+    "proven": 11,
+    "partial": 0,
+    "runs_with_violations": 0,
+    "median_seconds": 3.187222
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "version": "equiplan-poc/0.1",
+  "seed": 42,
+  "students": 1000,
+  "institutions": 50,
+  "events": 3,
+  "options": 6,
+  "unit_tests": 18,
+  "results": [
+    {
+      "chosen": [
+        "A1",
+        "B1",
+        "C2"
+      ],
+      "allocations": 520,
+      "unique_students": 403,
+      "min_institution_coverage": 0.0,
+      "mean_institution_coverage": 0.40299999999999997,
+      "institutions_reached": 27,
+      "travel_minutes": 0,
+      "local_physical_allocations": 120,
+      "violations": [],
+      "method": "B0",
+      "seconds": 0.008
+    },
+    {
+      "chosen": [
+        "A1",
+        "B1",
+        "C2"
+      ],
+      "allocations": 520,
+      "unique_students": 403,
+      "min_institution_coverage": 0.0,
+      "mean_institution_coverage": 0.40299999999999997,
+      "institutions_reached": 27,
+      "travel_minutes": 0,
+      "local_physical_allocations": 120,
+      "violations": [],
+      "method": "B1",
+      "seconds": 0.006
+    },
+    {
+      "chosen": [
+        "A1",
+        "B1",
+        "C2"
+      ],
+      "allocations": 520,
+      "unique_students": 403,
+      "min_institution_coverage": 0.0,
+      "mean_institution_coverage": 0.40299999999999997,
+      "institutions_reached": 27,
+      "travel_minutes": 0,
+      "local_physical_allocations": 120,
+      "violations": [],
+      "method": "B2",
+      "seconds": 0.007
+    },
+    {
+      "chosen": [
+        "A1",
+        "B2",
+        "C2"
+      ],
+      "allocations": 520,
+      "unique_students": 340,
+      "min_institution_coverage": 0.0,
+      "mean_institution_coverage": 0.34,
+      "institutions_reached": 49,
+      "travel_minutes": 0,
+      "local_physical_allocations": 120,
+      "violations": [],
+      "method": "max_participation",
+      "seconds": 0.706,
+      "maximum": 520,
+      "floor": 520
+    },
+    {
+      "chosen": [
+        "A2",
+        "B1",
+        "C2"
+      ],
+      "allocations": 520,
+      "unique_students": 440,
+      "min_institution_coverage": 0.15,
+      "mean_institution_coverage": 0.44,
+      "institutions_reached": 50,
+      "travel_minutes": 0,
+      "local_physical_allocations": 120,
+      "violations": [],
+      "method": "local_first",
+      "seconds": 2.159,
+      "maximum": 520,
+      "floor": 520
+    },
+    {
+      "chosen": [
+        "A1",
+        "B1",
+        "C2"
+      ],
+      "allocations": 520,
+      "unique_students": 519,
+      "min_institution_coverage": 0.45,
+      "mean_institution_coverage": 0.519,
+      "institutions_reached": 50,
+      "travel_minutes": 0,
+      "local_physical_allocations": 120,
+      "violations": [],
+      "method": "balanced",
+      "seconds": 49.94,
+      "maximum": 520,
+      "floor": 494
+    },
+    {
+      "chosen": [
+        "A2",
+        "B1",
+        "C2"
+      ],
+      "allocations": 520,
+      "unique_students": 404,
+      "min_institution_coverage": 0.15,
+      "mean_institution_coverage": 0.40399999999999997,
+      "institutions_reached": 50,
+      "travel_minutes": 0,
+      "local_physical_allocations": 120,
+      "violations": [],
+      "method": "min_travel",
+      "seconds": 0.994,
+      "maximum": 520,
+      "floor": 520
+    }
+  ]
+}

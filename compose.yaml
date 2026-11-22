@@ -1,0 +1,27 @@
+services:
+  database:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: equiplan
+      POSTGRES_USER: equiplan
+      POSTGRES_PASSWORD: ${EQUIPLAN_DB_PASSWORD:-local-demo-only-change-me}
+    volumes:
+      - equiplan_demo_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U equiplan -d equiplan"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  app:
+    build:
+      context: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      EQUIPLAN_DEMO: "1"
+      EQUIPLAN_DATABASE_URL: "postgresql+psycopg://equiplan:${EQUIPLAN_DB_PASSWORD:-local-demo-only-change-me}@database:5432/equiplan"
+    depends_on:
+      database:
+        condition: service_healthy
+volumes:
+  equiplan_demo_data:

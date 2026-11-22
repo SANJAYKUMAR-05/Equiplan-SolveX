@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "database": "sqlite",
+  "students": 1000,
+  "institutions": 50,
+  "solver_seconds": 2.690881,
+  "solver_status": "PROVEN",
+  "maximum_allocations": 475,
+  "participation_floor": 452,
+  "allocations": 475,
+  "unique_students": 475,
+  "min_coverage_bp": 4482,
+  "institutions_reached": 50,
+  "violations": [],
+  "confirmed_invitations": 475,
+  "outbox": {
+    "INVITATION": 475,
+    "REMINDER": 474
+  },
+  "external_messages_sent": 0,
+  "steps": [
+    "Built frontend and static assets served over HTTP",
+    "Three roles: backend authorization verified",
+    "Student availability persisted",
+    "Durable background CP-SAT job, all objectives proven",
+    "Office approval creates invitations atomically; duplicate approval idempotent",
+    "Own invitation visibility, RSVP and attendance separately persisted",
+    "Persistent outbox and administrator audit verified; zero external sends"
+  ]
+}
