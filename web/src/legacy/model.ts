@@ -16,6 +16,11 @@ export const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'
 export const hm=(minute:number)=>`${String(Math.floor(minute/60)).padStart(2,'0')}:${String(minute%60).padStart(2,'0')}`;
 export const minute=(time:string)=>{const [h,m]=time.split(':').map(Number);return h*60+m};
 export function dateAt(base:string,offset:number){const d=new Date(`${base}T00:00:00Z`);d.setUTCDate(d.getUTCDate()+offset);return d.toISOString().slice(0,10)}
+export function todayIST():string {
+ const parts=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
+ const byType=Object.fromEntries(parts.filter(p=>p.type!=="literal").map(p=>[p.type,p.value]));
+ return `${byType.year}-${byType.month}-${byType.day}`;
+}
 export function dateOffset(base:string,date:string){return Math.round((Date.parse(date+'T00:00:00Z')-Date.parse(base+'T00:00:00Z'))/86400000)}
 export function sessionLabel(o:Option,base:string){return `${dateAt(base,o.day)} · ${hm(o.start)}–${hm(o.end)} · ${o.mode==='online'?'Online':o.city}`}
 export function effective(weekly:Weekly[],exceptions:ExceptionDay[],day:number){return exceptions.find(e=>e.day===day)?.windows??weekly.find(w=>w.weekday===day%7)?.windows??null}

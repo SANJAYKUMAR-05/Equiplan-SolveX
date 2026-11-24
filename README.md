@@ -96,3 +96,22 @@ override the recurring pattern.
 - Demo limits remain: past-date draft validation and archive/retention policies
   are not implemented in this change. New scheduling continues to require human
   office approval. No real messages or students are involved.
+
+
+## Scheduling safety — PR #5
+All enabled event candidates are server-validated when an Office/Admin user
+creates or edits a planning request and again when optimization is queued.
+Events must start **strictly in the future in Asia/Kolkata time** and fall
+within the current moving 28-day planning view. Input validation returns
+HTTP 422; a previously valid draft that has expired returns HTTP 409 when
+queued. On approval the **selected sessions** are rechecked to prevent
+a solved job crossing a start time before office confirmation.
+
+Disabled legacy alternatives may remain in saved draft data without becoming
+schedulable. Confirmed historic events remain readable, cancelable and
+idempotent on approval retries; no existing records are rebased or deleted.
+Date pickers default to the next upcoming Saturday and avoid past dates,
+but **server-side validation is authoritative**, including same-day times.
+No delivery provider, migration, background scheduler or new infrastructure
+is introduced. The synthetic 2026 regression fixture uses a deterministic
+clock so tests remain repeatable after that demonstration weekend passes.

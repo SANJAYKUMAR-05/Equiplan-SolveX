@@ -6,6 +6,7 @@ from sqlalchemy import select, insert, update, func
 from fastapi import HTTPException
 from equiplan_v1.domain import Snapshot, Student, Option, Commitment, audit, metrics, check, route_table, resource_conflict
 from equiplan_v1.solver import solve
+from .scheduling_safety import ensure_schedulable
 from .db import control, institutions, users, students, plans, jobs, invites, outbox, one, many, write, bump, log, now
 
 def uid():return str(uuid4())
@@ -63,6 +64,7 @@ def enqueue(engine,actor,pid,revision,policy,budget):
     with write(engine) as c:
         require(c,actor,('office','admin'));p=get_plan(c,pid)
         if p['state']!='DRAFT' or p['revision']!=revision:fail(409,'Request changed or is no longer a draft')
+        ensure_schedulable(p['options'],one(c,control,control.c.id==1)['week_start'],stage='queue')
         if c.execute(select(func.count()).select_from(jobs).where(jobs.c.state.in_(['QUEUED','RUNNING']))).scalar_one()>=4:fail(429,'Optimization queue full')
         snap,data_rev=active_snap(c,p['options']);jid=uid();h=snap.digest()
         c.execute(insert(jobs).values(id=jid,plan_id=pid,plan_revision=revision,dataset_revision=data_rev,snapshot=snap.model_dump(mode='json'),snapshot_hash=h,policy=policy,budget=budget,state='QUEUED',result=None,created_at=now(),lease_until=None,worker=None))
@@ -101,6 +103,9 @@ def approve(engine,actor,jid,revision,snapshot_hash):
         if p['state']=='CONFIRMED' and p['approved_job']==jid and revision==p['revision'] and snapshot_hash==j['snapshot_hash']:
             return {'plan_id':p['id'],'state':'CONFIRMED','idempotent':True,'invites_created':c.execute(select(func.count()).select_from(invites).where(invites.c.plan_id==p['id'])).scalar_one()}
         if p['state']!='DRAFT' or p['revision']!=revision or j['plan_revision']!=revision or j['snapshot_hash']!=snapshot_hash:fail(409,'Stale or mismatched recommendation')
+        # Recheck the selected sessions at approval time; a running job may cross an event start.
+        selected=(j['result'] or {}).get('chosen_options',[])
+        ensure_schedulable([o for o in p['options'] if o['id'] in selected],one(c,control,control.c.id==1)['week_start'],stage='approval')
         fresh,data_rev=active_snap(c,p['options'])
         if data_rev!=j['dataset_revision'] or fresh.digest()!=j['snapshot_hash']:fail(409,'Availability, resources or data changed. Re-run optimization.')
         result=j['result'] or {}

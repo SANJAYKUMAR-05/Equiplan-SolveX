@@ -20,7 +20,7 @@ jobs:
             requirements_v1.txt
             requirements_app.txt
       - run: pip install -r requirements_app.txt
-      - run: python -m unittest -v equiplan_app.test_planning_window equiplan_app.test_availability_operations equiplan_app.test_extended equiplan_app.test_integration equiplan_app.test_auth equiplan_v1.test_engine equiplan_poc.Checks
+      - run: python -m unittest -v equiplan_app.test_scheduling_safety equiplan_app.test_planning_window equiplan_app.test_availability_operations equiplan_app.test_extended equiplan_app.test_integration equiplan_app.test_auth equiplan_v1.test_engine equiplan_poc.Checks
   frontend:
     runs-on: ubuntu-latest
     defaults:
