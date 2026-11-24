@@ -258,6 +258,8 @@ def create_app(database_url=None,demo=None,start_worker=True,student_count=1000,
     register_extended_routes(app,engine,Actor)
     from .availability_operations import register as register_availability_routes
     register_availability_routes(app,engine,Actor)
+    from .housekeeping import register as register_housekeeping_routes
+    register_housekeeping_routes(app,engine,Actor,demo)
     static=Path(static_dir or Path(__file__).parent.parent/'frontend'/'dist')
     if static.is_dir():app.mount('/',StaticFiles(directory=static,html=True),name='web')
     return app

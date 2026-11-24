@@ -115,3 +115,21 @@ but **server-side validation is authoritative**, including same-day times.
 No delivery provider, migration, background scheduler or new infrastructure
 is introduced. The synthetic 2026 regression fixture uses a deterministic
 clock so tests remain repeatable after that demonstration weekend passes.
+
+## Admin housekeeping
+The Next.js Admin workspace includes a Housekeeping page for local synthetic
+data. Import up to 100 fictional institutions from CSV (`id,name`, IDs starting
+with `demo-`, names starting with `Demo `), preview duplicate/invalid rows, then
+explicitly confirm the batch. The import is atomic and supports quoted names.
+
+Administrators can change the office/admin role and active status of unbound
+synthetic staff accounts. Their own account, seeded recovery accounts and
+externally bound accounts are protected. Production identity provisioning
+remains outside this demo.
+
+Expired-availability cleanup removes only date exceptions before the current
+planning week (Asia/Kolkata), following explicit preview and confirmation.
+A dataset revision or planning-week change invalidates the preview.
+Recurring availability, future exceptions, plans, jobs, invitations, attendance,
+notification records and the activity log are not deleted. There is no automatic
+purge or production retention policy. All three new operations are demo-only.
