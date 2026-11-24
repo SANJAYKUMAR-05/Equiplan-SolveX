@@ -77,3 +77,22 @@ demonstration. Real outbound reminders and a rolling planning horizon remain
 separate follow-on work. Quick weekend presets let students submit a repeatable
 Saturday/Sunday pattern with fewer taps; date-specific exceptions still
 override the recurring pattern.
+
+
+## Rolling planning calendar (PR #4)
+- `control.week_start` remains an **immutable Monday anchor** for existing
+  relative day indexes, approval snapshots and confirmed invitation footprints.
+- The current **28-day planning view advances every Monday in Asia/Kolkata**
+  without a cron job, data rewrite or new database table.
+- `GET /api/v1/me` returns `planning_week_start`, `window_start_day`,
+  `window_end_day` and `window_end_exclusive`; old `week_start` is unchanged.
+- Office availability heatmaps and weekend reminder weeks use the moving view.
+  Student date exceptions and new session drafts can select dates after the
+  original 28 days, and old date-specific overrides remain stored.
+- Confirmed invitations, historical event IDs, snapshots and conflict footprints
+  are still represented in their original absolute-epoch coordinates.
+- The domain bounds allow day indexes for approximately 100 years; this is a
+  bounded engineering safeguard, not a plan for long-term data retention.
+- Demo limits remain: past-date draft validation and archive/retention policies
+  are not implemented in this change. New scheduling continues to require human
+  office approval. No real messages or students are involved.

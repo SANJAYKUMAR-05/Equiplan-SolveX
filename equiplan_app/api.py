@@ -12,6 +12,7 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
 from sqlalchemy import select, update, insert, func
 from equiplan_v1.domain import Student, Option, Weekly, ExceptionDay, Snapshot, Policy, Identifier
 from . import db as d
+from .planning_window import planning_window
 from .service import require, get_plan, get_job, active_snap, plan_summary, enqueue, run_one, approve, outbox_add, uid, fail
 
 class Strict(BaseModel):model_config=ConfigDict(extra='forbid')
@@ -19,7 +20,7 @@ class Login(Strict):account:Identifier
 class Availability(Strict):
     expected_revision:int=Field(ge=1,strict=True)
     weekly:tuple[Weekly,...]=Field(max_length=7)
-    exceptions:tuple[ExceptionDay,...]=Field(max_length=28)
+    exceptions:tuple[ExceptionDay,...]=Field(max_length=256)
 class PlanInput(Strict):
     title:str=Field(min_length=1,max_length=160)
     options:tuple[Option,...]=Field(min_length=1,max_length=24)
@@ -118,7 +119,7 @@ def create_app(database_url=None,demo=None,start_worker=True,student_count=1000,
     @app.get('/api/v1/me')
     def me(a:Actor):
         with engine.connect() as c:state=d.one(c,d.control,d.control.c.id==1)
-        return a|{'week_start':state['week_start'],'dataset_revision':state['dataset_revision']}
+        return a|planning_window(state['week_start'])|{'dataset_revision':state['dataset_revision']}
     @app.get('/api/v1/student/availability')
     def availability(a:Actor):
         with engine.connect() as c:return student_record(c,a)
@@ -149,7 +150,7 @@ def create_app(database_url=None,demo=None,start_worker=True,student_count=1000,
         with engine.connect() as c:
             state=d.one(c,d.control,d.control.c.id==1)
             count=lambda t: c.execute(select(func.count()).select_from(t)).scalar_one()
-            return {'student_count':count(d.students),'institution_count':count(d.institutions),'plan_count':count(d.plans),'invitation_count':count(d.invites),'dataset_revision':state['dataset_revision'],'week_start':state['week_start'],'notification_count':count(d.outbox)}
+            return {'student_count':count(d.students),'institution_count':count(d.institutions),'plan_count':count(d.plans),'invitation_count':count(d.invites),'dataset_revision':state['dataset_revision'],'week_start':state['week_start'],'planning_week_start':planning_window(state['week_start'])['planning_week_start'],'notification_count':count(d.outbox)}
     @app.get('/api/v1/office/institutions')
     def office_institutions(a:Actor):
         role(a,('office','admin'))

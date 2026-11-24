@@ -12,10 +12,10 @@ DAY = 1440
 HORIZON = 28
 Identifier = Annotated[str, Field(strict=True, min_length=1, max_length=64, pattern=r'^[A-Za-z0-9_.:-]+$')]
 Minute = Annotated[int, Field(strict=True, ge=0, le=DAY)]
-DayIndex = Annotated[int, Field(strict=True, ge=0, lt=HORIZON)]
+DayIndex = Annotated[int, Field(strict=True, ge=0, le=36524)]  # absolute offset from immutable Monday
 Weekday = Annotated[int, Field(strict=True, ge=0, le=6)]
 TravelMinute = Annotated[int, Field(strict=True, ge=0, le=720)]
-AbsoluteMinute = Annotated[int, Field(strict=True, ge=0, le=DAY*HORIZON)]
+AbsoluteMinute = Annotated[int, Field(strict=True, ge=0, le=DAY*36525)]
 Year = Annotated[int, Field(strict=True, ge=1, le=10)]
 Policy = Literal['max_participation','local_first','balanced','min_travel']
 POLICIES = ('max_participation','local_first','balanced','min_travel')
@@ -61,7 +61,7 @@ class Student(Frozen):
     city: Identifier
     year: Year
     weekly: Annotated[tuple[Weekly,...], Field(max_length=7)] = ()
-    exceptions: Annotated[tuple[ExceptionDay,...], Field(max_length=HORIZON)] = ()
+    exceptions: Annotated[tuple[ExceptionDay,...], Field(max_length=256)] = ()
     travel_limit_minutes: TravelMinute = 90  # maximum each way
     commitments: Annotated[tuple[Commitment,...], Field(max_length=32)] = ()
     active: Annotated[bool, Field(strict=True)] = True
