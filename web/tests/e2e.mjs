@@ -22,11 +22,19 @@ try {
    await page.getByRole("heading",{name:"Availability intelligence"}).waitFor();
    await page.locator("table tbody tr").first().waitFor({timeout:15000});
    assert((await page.locator("table tbody tr").count())>10);
+   await page.getByRole("heading",{name:"Weekend response collection"}).waitFor();
+   await page.getByRole("button",{name:/Queue .* in-app reminders|No new reminders to queue/}).waitFor();
+   await page.getByText("In-app demo only · No SMS, email or WhatsApp").waitFor();
  });
  await step("student dashboard and editable travel profile",async()=>{
    await page.getByRole("button",{name:"Sign out"}).click();
    await page.getByRole("button",{name:/Student 00-000/}).click();
    await page.getByRole("heading",{name:/Welcome, Student/}).waitFor();
+   await page.getByRole("button",{name:"Availability"}).click();
+   await page.getByRole("heading",{name:"Weekend quick fill"}).waitFor();
+   await page.getByRole("button",{name:/Both unavailable/}).click();
+   assert.equal(await page.getByRole("combobox",{name:"Saturday status"}).inputValue(),"unavailable");
+   assert.equal(await page.getByRole("combobox",{name:"Sunday status"}).inputValue(),"unavailable");
    await page.getByRole("button",{name:"Profile"}).click();
    await page.getByRole("heading",{name:"My profile"}).waitFor();
    await page.getByRole("button",{name:"Save preferences"}).waitFor();
