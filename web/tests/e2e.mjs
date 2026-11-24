@@ -14,6 +14,7 @@ try {
  await step("office login and dashboard",async()=>{
    await page.getByRole("button",{name:/Office planner/}).click();
    await page.getByRole("heading",{name:"Community at a glance"}).waitFor();
+   await page.locator(".metric").first().waitFor({timeout:15000});
    assert((await page.locator(".metric").count())>0);
  });
  await step("office heatmap shows real counts",async()=>{
