@@ -14,7 +14,7 @@ Install Docker and Docker Compose, then run from the repository root:
 docker compose up --build
 ```
 
-Open http://localhost:8000. API documentation: http://localhost:8000/docs.
+Open the Next.js application at **http://localhost:3000**. The existing Vite compatibility demo remains at http://localhost:8000. API documentation: http://localhost:8000/docs.
 
 The demo seeds 1,000 synthetic students and 50 institutions. Sign in as a synthetic Student, Office planner or Administrator. See [the complete setup guide](EQUIPLAN_PHASE_III_README.md) for Python development, testing and the Supabase test configuration.
 
@@ -39,7 +39,8 @@ Recorded solver time on the PostgreSQL smoke run: 2.61 seconds. This is not a pr
 
 ## Project layout
 
-- `frontend/` — React, TypeScript and FullCalendar
+- `web/` — Next.js 16, React, TypeScript, Tailwind, FullCalendar, React Query-ready dependencies and SolveX theme
+- `frontend/` — Original Vite compatibility frontend retained intact
 - `equiplan_app/` — FastAPI, role authorization, persistence, background jobs
 - `equiplan_v1/` — OR-Tools CP-SAT scheduling and validation
 - `compose.yaml` — local PostgreSQL demo
@@ -53,3 +54,10 @@ Remaining gates: real-browser/mobile acceptance, live Supabase test authenticati
 ## Team SolveX
 
 Sanjay Kumar S · Abisri M · Shenbaga Kasthuri R · MeenaPriya M
+
+## Implementation status — 24 November 2026
+The Next.js application now reuses the validated Phase III workflows and adds student dashboard/profile and travel editing, office heatmap, admin paginated student management, synthetic-only CSV import (simple unquoted CSV), admin staff provisioning, and operational charts. New backend endpoints are covered by regression tests. The demonstration is **synthetic only** and is not a production deployment.
+
+**Pending against the master implementation brief:** polished independent App Router page modules (the functional views currently use a shared client application), production-grade Supabase account provisioning, Alembic migrations, Redis/Celery notification delivery, real email/SMS/WhatsApp providers, hybrid session allocation, complete student/institution bulk import workflow, proper CSV quoted-field support, confirmed-event replanning, and full Playwright mobile E2E acceptance. Do not use real student data or expose the demo role picker publicly.
+
+Development quick start: `docker compose up --build -d`. Open `http://localhost:3000/login` and select a labelled synthetic role. Use `http://localhost:8000/docs` for REST documentation. No live messages are sent.

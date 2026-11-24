@@ -250,6 +250,8 @@ def create_app(database_url=None,demo=None,start_worker=True,student_count=1000,
     def notifications(a:Actor):
         role(a,('admin',))
         with engine.connect() as c:return {'counts':d.many(c,select(d.outbox.c.kind,d.outbox.c.state,func.count().label('count')).group_by(d.outbox.c.kind,d.outbox.c.state)),'delivery':'local_only'}
+    from .extended import register as register_extended_routes
+    register_extended_routes(app,engine,Actor)
     static=Path(static_dir or Path(__file__).parent.parent/'frontend'/'dist')
     if static.is_dir():app.mount('/',StaticFiles(directory=static,html=True),name='web')
     return app
