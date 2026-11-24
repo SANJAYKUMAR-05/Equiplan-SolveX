@@ -36,7 +36,8 @@ class AvailabilityOperations(unittest.TestCase):
     def queue(self,preview,headers=None,institution=None):
         return self.call("POST","/office/availability/nudges",headers or self.office,{
             "week_offset":preview["week_offset"],"institution":institution,
-            "expected_dataset_revision":preview["dataset_revision"]})
+            "expected_dataset_revision":preview["dataset_revision"],
+            "expected_week_start":preview["week_start"]})
     def test_missing_weekend_is_not_explicit_unavailable(self):
         self.set_weekly([{"weekday":5,"windows":[]}])
         x=self.preview()
@@ -52,7 +53,8 @@ class AvailabilityOperations(unittest.TestCase):
         before=self.preview()
         self.assertEqual(next(x for x in before["students_needing_response"] if x["id"]=="s00-000")["missing_days"],["Saturday","Sunday"])
         self.call("POST","/office/availability/nudges",self.student,{
-            "week_offset":0,"expected_dataset_revision":before["dataset_revision"]},403)
+            "week_offset":0,"expected_dataset_revision":before["dataset_revision"],
+            "expected_week_start":before["week_start"]},403)
         first=self.queue(before)
         self.assertEqual(first["queued"],before["needs_response"])
         self.assertEqual(first["external_messages_sent"],0)
@@ -72,7 +74,8 @@ class AvailabilityOperations(unittest.TestCase):
         x=self.preview()
         self.set_weekly([])
         self.call("POST","/office/availability/nudges",self.office,{
-            "week_offset":0,"expected_dataset_revision":x["dataset_revision"]},409)
+            "week_offset":0,"expected_dataset_revision":x["dataset_revision"],
+            "expected_week_start":x["week_start"]},409)
         self.assertEqual(self.call("GET","/student/availability/nudges",self.student),[])
     def test_week_filter_role_boundaries(self):
         self.call("GET","/office/availability/completeness",self.student,status=403)

@@ -51,6 +51,7 @@ export function AvailabilityCoordination({ institution }: { institution: string 
         "/office/availability/nudges", "POST", {
           week_offset: state.week_offset, institution: state.institution,
           expected_dataset_revision: state.dataset_revision,
+          expected_week_start: state.week_start,
         });
       setFeedback(`${response.queued} in-app reminders queued. ${response.external_messages_sent} external messages sent.`);
       setRefresh(i => i + 1);

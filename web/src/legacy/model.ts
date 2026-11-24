@@ -2,7 +2,7 @@ export type Window={start:number;end:number};
 export type Weekly={weekday:number;windows:Window[]};
 export type ExceptionDay={day:number;windows:Window[]};
 export type Role='student'|'office'|'admin';
-export type User={id:string;name:string;role:Role;active:boolean;week_start:string;dataset_revision:number};
+export type User={id:string;name:string;role:Role;active:boolean;week_start:string;planning_week_start:string;window_start_day:number;window_end_day:number;window_end_exclusive:string;dataset_revision:number};
 export type Profile={id:string;institution:string;city:string;year:number;weekly:Weekly[];exceptions:ExceptionDay[];travel_limit_minutes:number};
 export type StudentRecord={id:string;institution_id:string;profile:Profile;revision:number;name?:string};
 export type Option={id:string;event:string;day:number;start:number;end:number;city:string|null;mode:'online'|'physical';capacity:number;resources:string[];institutions:string[];years:number[];groups:string[];enabled:boolean};
@@ -20,5 +20,5 @@ export function dateOffset(base:string,date:string){return Math.round((Date.pars
 export function sessionLabel(o:Option,base:string){return `${dateAt(base,o.day)} · ${hm(o.start)}–${hm(o.end)} · ${o.mode==='online'?'Online':o.city}`}
 export function effective(weekly:Weekly[],exceptions:ExceptionDay[],day:number){return exceptions.find(e=>e.day===day)?.windows??weekly.find(w=>w.weekday===day%7)?.windows??null}
 export function splitList(value:string){return value.split(',').map(x=>x.trim()).filter(Boolean)}
-export function calendarEvents(base:string,weekly:Weekly[],exceptions:ExceptionDay[]){return Array.from({length:28},(_,day)=>{const w=effective(weekly,exceptions,day);return (w??[]).map((x,i)=>({id:`${day}-${i}`,title:exceptions.some(e=>e.day===day)?'Date override':'Available',start:`${dateAt(base,day)}T${hm(x.start)}:00`,end:x.end===1440?`${dateAt(base,day+1)}T00:00:00`:`${dateAt(base,day)}T${hm(x.end)}:00`,backgroundColor:exceptions.some(e=>e.day===day)?'#df8e3e':'#37896e',borderColor:'transparent'}))}).flat()}
+export function calendarEvents(base:string,weekly:Weekly[],exceptions:ExceptionDay[],windowStartDay=0){return Array.from({length:28},(_,offset)=>{const day=windowStartDay+offset;const w=effective(weekly,exceptions,day);return (w??[]).map((x,i)=>({id:`${day}-${i}`,title:exceptions.some(e=>e.day===day)?'Date override':'Available',start:`${dateAt(base,day)}T${hm(x.start)}:00`,end:x.end===1440?`${dateAt(base,day+1)}T00:00:00`:`${dateAt(base,day)}T${hm(x.end)}:00`,backgroundColor:exceptions.some(e=>e.day===day)?'#df8e3e':'#37896e',borderColor:'transparent'}))}).flat()}
 export function meaningfulError(payload:unknown):string{if(payload&&typeof payload==='object'&&'detail'in payload){const d=(payload as {detail:unknown}).detail;if(typeof d==='string')return d;if(Array.isArray(d))return d.map(v=>v.msg??'Invalid field').join('; ')}return 'Request failed. Please retry.'}

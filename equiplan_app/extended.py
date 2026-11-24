@@ -11,6 +11,7 @@ from sqlalchemy import select,insert,update,func
 from equiplan_v1.domain import Student,Identifier
 from . import db as d
 from .service import require,fail
+from .planning_window import planning_window
 
 class Strict(BaseModel):
     model_config=ConfigDict(extra="forbid")
@@ -59,26 +60,30 @@ def register(app,engine,Actor):
     def heatmap(a:Actor,institution:Identifier|None=None):
         with engine.connect() as c:
             require(c,a,("office","admin"))
-            start=date.fromisoformat(d.one(c,d.control,d.control.c.id==1)["week_start"])
+            state=d.one(c,d.control,d.control.c.id==1)
+            window=planning_window(state["week_start"])
+            start=date.fromisoformat(window["planning_week_start"])
+            start_day=window["window_start_day"]
             query=select(d.students.c.profile).select_from(d.students.join(d.users).join(d.institutions)).where(d.users.c.active==True,d.institutions.c.active==True)
             if institution:query=query.where(d.students.c.institution_id==institution)
             profiles=[Student.model_validate(row["profile"]) for row in d.many(c,query)]
             result=[]
             windows=((540,720),(720,900),(900,1080),(1080,1260))
             for offset in range(28):
-                weekday=offset%7
+                day=start_day+offset
+                weekday=day%7
                 current=start+timedelta(days=offset)
                 for begin,end in windows:
                     counts=Counter()
                     for student in profiles:
-                        ex=next((x for x in student.exceptions if x.day==offset),None)
+                        ex=next((x for x in student.exceptions if x.day==day),None)
                         rec=next((x for x in student.weekly if x.weekday==weekday),None)
                         current_slot=ex if ex is not None else rec
                         if current_slot is None:counts["unknown"]+=1
                         elif any(w.start<=begin and w.end>=end for w in current_slot.windows):counts["available"]+=1
                         else:counts["unavailable"]+=1
                     result.append({"date":current.isoformat(),"start":begin,"end":end,"total":len(profiles),"available":counts["available"],"unavailable":counts["unavailable"],"unknown":counts["unknown"],"tentative":0})
-            return {"institution":institution,"total_students":len(profiles),"timezone":"Asia/Kolkata","slots":result}
+            return {"institution":institution,"total_students":len(profiles),"timezone":"Asia/Kolkata","planning_week_start":window["planning_week_start"],"slots":result}
     @app.get("/api/v1/admin/students")
     def student_page(a:Actor,offset:int=0,limit:int=25,search:str=""):
         if offset<0 or not 1<=limit<=100:fail(422,"Invalid pagination")

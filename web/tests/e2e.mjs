@@ -5,6 +5,7 @@ const base = process.env.EQUIPLAN_E2E_URL || "http://127.0.0.1:3001";
 const browser = await chromium.launch({headless:true,executablePath:"/usr/bin/google-chrome",args:["--no-sandbox","--disable-dev-shm-usage"]});
 const page = await browser.newPage({viewport:{width:1360,height:900}});
 const checks = [];
+let windowInfo;
 async function step(name,fn){await fn();checks.push(name);console.log("PASS",name);}
 try {
  await step("login loads demo accounts",async()=>{
@@ -16,6 +17,15 @@ try {
    await page.getByRole("heading",{name:"Community at a glance"}).waitFor();
    await page.locator(".metric").first().waitFor({timeout:15000});
    assert((await page.locator(".metric").count())>0);
+   windowInfo = await page.evaluate(async()=>{
+     const token=window.sessionStorage.getItem("equiplan_demo_token");
+     const response=await fetch("/api/v1/me",{headers:{Authorization:"Bearer "+token}});
+     return await response.json();
+   });
+   assert(windowInfo.planning_week_start);
+   assert.equal(windowInfo.window_start_day%7,0);
+   assert.equal(windowInfo.window_end_day-windowInfo.window_start_day,28);
+   assert.equal(windowInfo.week_start,"2026-11-23");
  });
  await step("office heatmap shows real counts",async()=>{
    await page.getByRole("button",{name:"Heatmap"}).click();
@@ -32,6 +42,8 @@ try {
    await page.getByRole("heading",{name:/Welcome, Student/}).waitFor();
    await page.getByRole("button",{name:"Availability"}).click();
    await page.getByRole("heading",{name:"Weekend quick fill"}).waitFor();
+   await page.locator('input[aria-label="Exception date"]').waitFor();
+   assert.equal(await page.locator('input[aria-label="Exception date"]').getAttribute("min"),windowInfo.planning_week_start);
    await page.getByRole("button",{name:/Both unavailable/}).click();
    assert.equal(await page.getByRole("combobox",{name:"Saturday status"}).inputValue(),"unavailable");
    assert.equal(await page.getByRole("combobox",{name:"Sunday status"}).inputValue(),"unavailable");

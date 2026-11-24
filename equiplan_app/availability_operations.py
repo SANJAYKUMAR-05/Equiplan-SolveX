@@ -13,6 +13,7 @@ from sqlalchemy import (Column, ForeignKey, Integer, String, Table, UniqueConstr
 from equiplan_v1.domain import Identifier, Student
 from . import db as d
 from .service import require, fail, uid
+from .planning_window import planning_window
 
 
 availability_nudges = Table(
@@ -33,15 +34,16 @@ class ReminderRequest(BaseModel):
     week_offset: int = Field(ge=0, le=3, strict=True)
     institution: Identifier | None = None
     expected_dataset_revision: int = Field(ge=1, strict=True)
+    expected_week_start: date
 
 
-def weekend_status(student: Student, week_offset: int):
+def weekend_status(student: Student, week_offset: int, base_offset: int = 0):
     """Return missing Saturday/Sunday days. Date exceptions override recurring data."""
     exceptions = {x.day for x in student.exceptions}
     weekly = {x.weekday for x in student.weekly}
     missing = []
     for weekday in (5, 6):
-        day_index = week_offset * 7 + weekday
+        day_index = base_offset + week_offset * 7 + weekday
         if day_index not in exceptions and weekday not in weekly:
             missing.append("Saturday" if weekday == 5 else "Sunday")
     return missing
@@ -59,11 +61,13 @@ def roster(conn, institution=None):
 
 def week_start(conn, offset):
     state = d.one(conn, d.control, d.control.c.id == 1)
-    return (date.fromisoformat(state["week_start"]) + timedelta(days=7 * offset)).isoformat(), state["dataset_revision"]
+    window = planning_window(state["week_start"])
+    return ((date.fromisoformat(window["planning_week_start"]) + timedelta(days=7 * offset)).isoformat(),
+            state["dataset_revision"], window["window_start_day"])
 
 
 def coverage(conn, offset, institution):
-    start, revision = week_start(conn, offset)
+    start, revision, base_offset = week_start(conn, offset)
     people = roster(conn, institution)
     nudged = {r["student_id"] for r in d.many(
         conn, select(availability_nudges.c.student_id).where(
@@ -74,7 +78,7 @@ def coverage(conn, offset, institution):
     needs = []
     for row in people:
         student = Student.model_validate(row["profile"])
-        missed = weekend_status(student, offset)
+        missed = weekend_status(student, offset, base_offset)
         label = "complete" if not missed else "missing" if len(missed) == 2 else "partial"
         counts[label] += 1
         cohort = cohorts.setdefault(row["institution_id"], {"total": 0, "complete": 0, "partial": 0, "missing": 0})
@@ -112,8 +116,8 @@ def register(app, engine, Actor):
             if body.institution and not d.one(conn, d.institutions, d.institutions.c.id == body.institution):
                 fail(404, "Institution not found")
             status = coverage(conn, body.week_offset, body.institution)
-            if status["dataset_revision"] != body.expected_dataset_revision:
-                fail(409, "Availability changed; refresh reminder preview before queuing")
+            if status["dataset_revision"] != body.expected_dataset_revision or status["week_start"] != body.expected_week_start.isoformat():
+                fail(409, "Planning week or availability changed; refresh reminder preview before queuing")
             targets = [x for x in status["students_needing_response"] if not x["already_queued"]]
             for target in targets:
                 conn.execute(insert(availability_nudges).values(
@@ -141,7 +145,8 @@ def register(app, engine, Actor):
             result = []
             for entry in entries:
                 days = (date.fromisoformat(entry["week_start"]) - start).days
-                if days < 0 or days % 7 or days >= 28:
+                window = planning_window(state["week_start"])
+                if days < window["window_start_day"] or days % 7 or days >= window["window_end_day"]:
                     continue
                 missing = weekend_status(student, days // 7)
                 result.append({"id": entry["id"], "week_start": entry["week_start"],
