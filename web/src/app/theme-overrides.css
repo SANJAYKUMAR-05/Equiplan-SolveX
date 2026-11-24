@@ -1,0 +1,26 @@
+/* EquiPlan SolveX visual tokens, modernized without breaking the validated legacy workflows. */
+:root{font-family:Inter,ui-sans-serif,system-ui,sans-serif!important;background:#F8F8F5!important;color:#111111!important;--ink:#111111!important;--green:#EAB308!important;--light:#FFFBEB!important;--border:#E5E5E0!important;--muted:#737373!important;--panel:#FFFFFF!important}
+body{background:#F8F8F5!important;color:#111!important}
+h1,h2,h3{color:#111!important}button{background:#FACC15;color:#111}button:hover{background:#EAB308}
+.sidebar{background:#111!important;color:#fff!important}
+.sidebar .brand,.sidebar .brand-mark{color:#111}
+.sidebar nav button{background:transparent;color:#ddd}
+.sidebar nav button:hover,.sidebar nav button.selected{background:#FACC15!important;color:#111!important}
+.brand-mark{background:#FACC15!important;color:#111!important}
+.login-hero{background:#111!important;color:#fff!important}
+.login-hero h1{color:#fff!important}.login-hero p{color:#e5e5e5}
+.login-hero .brand{color:#fff!important}.login-hero .brand-mark{color:#111!important}
+.card,.metric{background:#fff!important;border-color:#e5e5e0!important}
+.eyebrow{color:#A16207!important}.login-hero .eyebrow{color:#FACC15!important}
+input:focus,select:focus,textarea:focus{outline-color:#FACC15!important}
+a{color:#854D0E}
+
+/* Final colour alignment: remove remaining legacy green from decorative UI. */
+.login-hero::before,.login-hero::after{background:rgba(250,204,21,.12)!important;border-color:rgba(250,204,21,.20)!important}
+.avatar,.account .avatar{background:#FEF08A!important;color:#111!important}
+.account .arrow,.arrow{color:#A16207!important}
+.account:hover{border-color:#FACC15!important;background:#FFFBEB!important}
+.demo-label,.demo-indicator{background:#FFFBEB!important;color:#854D0E!important}
+.login-pane{background:#F8F8F5!important}
+.role-label,.sidebar-bottom{color:#D4D4D4!important}
+.metric strong,.card h2{color:#111!important}

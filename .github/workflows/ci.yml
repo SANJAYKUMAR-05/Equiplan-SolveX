@@ -20,7 +20,7 @@ jobs:
             requirements_v1.txt
             requirements_app.txt
       - run: pip install -r requirements_app.txt
-      - run: python -m unittest -v equiplan_app.test_integration equiplan_app.test_auth equiplan_v1.test_engine equiplan_poc.Checks
+      - run: python -m unittest -v equiplan_app.test_extended equiplan_app.test_integration equiplan_app.test_auth equiplan_v1.test_engine equiplan_poc.Checks
   frontend:
     runs-on: ubuntu-latest
     defaults:
@@ -36,3 +36,18 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm test
+
+  next-web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run build

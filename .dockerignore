@@ -16,3 +16,7 @@ output
 upload
 template_render
 *.png
+
+web/node_modules/
+web/.next/
+web/
