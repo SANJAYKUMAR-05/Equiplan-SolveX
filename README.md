@@ -128,8 +128,8 @@ Scope: official Problem Statement Catalogue, printed pages 6–7, using only syn
 | Suggest event dates and let office confirm | CP-SAT candidate optimization and human confirmation implemented |
 | Session invites and confirmed-attendance list | In-app invitations, separate accepted RSVP list and recorded attendance implemented |
 | Reminders via email, SMS or WhatsApp | External provider not configured; in-app reminder demonstration only |
-| Add/import students and institutions, manage roles | Synthetic student CSV import, institution add/deactivate and demo staff creation; bulk institution import and full staff lifecycle pending |
-| Remove old data and activity log | Activity log and non-destructive account deactivation implemented; historical data clean-up remains pending |
+| Add/import students and institutions, manage roles | Synthetic student and institution CSV import, institution add/deactivate, and protected demo staff creation, role changes and activation controls; production identity management pending |
+| Remove old data and activity log | Activity log, account deactivation and confirmed cleanup of expired availability exceptions implemented; wider historical retention policy pending |
 
 This is a hackathon prototype, not a production release. Attendance recording in the synthetic walkthrough is a simulation; no real session or message is sent.
 
@@ -139,3 +139,21 @@ cd web
 EQUIPLAN_ACCEPTANCE_URL=http://127.0.0.1:3002 EQUIPLAN_ACCEPTANCE_DISPOSABLE=1 node tests/acceptance.mjs
 ```
 The test creates a synthetic student, saves availability on a phone-sized viewport, filters the audience, creates and optimizes a session, confirms the invitation, accepts RSVP, records attendance and checks the audit log. Do not run it against the team's normal shared demo database.
+
+## Admin housekeeping
+The Next.js Admin workspace includes a Housekeeping page for local synthetic
+data. Import up to 100 fictional institutions from CSV (`id,name`, IDs starting
+with `demo-`, names starting with `Demo `), preview duplicate/invalid rows, then
+explicitly confirm the batch. The import is atomic and supports quoted names.
+
+Administrators can change the office/admin role and active status of unbound
+synthetic staff accounts. Their own account, seeded recovery accounts and
+externally bound accounts are protected. Production identity provisioning
+remains outside this demo.
+
+Expired-availability cleanup removes only date exceptions before the current
+planning week (Asia/Kolkata), following explicit preview and confirmation.
+A dataset revision or planning-week change invalidates the preview.
+Recurring availability, future exceptions, plans, jobs, invitations, attendance,
+notification records and the activity log are not deleted. There is no automatic
+purge or production retention policy. All three new operations are demo-only.
