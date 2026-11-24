@@ -5,10 +5,10 @@ No actual Maatram personal data is accepted by the import endpoint.
 from collections import Counter
 from datetime import date,timedelta
 from typing import Annotated
-from fastapi import Depends
+from fastapi import Depends, Query
 from pydantic import BaseModel,Field,ConfigDict
 from sqlalchemy import select,insert,update,func
-from equiplan_v1.domain import Student,Identifier
+from equiplan_v1.domain import Student,Identifier,covers
 from . import db as d
 from .service import require,fail
 from .planning_window import planning_window
@@ -57,7 +57,7 @@ def register(app,engine,Actor):
             d.bump(c);d.log(c,a["id"],"travel_updated",a["id"],city=body.city)
             return {"revision":revision,"profile":data.model_dump(mode="json")}
     @app.get("/api/v1/office/heatmap")
-    def heatmap(a:Actor,institution:Identifier|None=None):
+    def heatmap(a:Actor,institution:Identifier|None=None,year:Annotated[int|None,Query(ge=1,le=10)]=None,group:Identifier|None=None):
         with engine.connect() as c:
             require(c,a,("office","admin"))
             state=d.one(c,d.control,d.control.c.id==1)
@@ -65,8 +65,11 @@ def register(app,engine,Actor):
             start=date.fromisoformat(window["planning_week_start"])
             start_day=window["window_start_day"]
             query=select(d.students.c.profile).select_from(d.students.join(d.users).join(d.institutions)).where(d.users.c.active==True,d.institutions.c.active==True)
-            if institution:query=query.where(d.students.c.institution_id==institution)
-            profiles=[Student.model_validate(row["profile"]) for row in d.many(c,query)]
+            all_profiles=[Student.model_validate(row["profile"]) for row in d.many(c,query)]
+            profiles=[student for student in all_profiles if
+                      (not institution or student.institution==institution)
+                      and (year is None or student.year==year)
+                      and (not group or group in student.groups)]
             result=[]
             windows=((540,720),(720,900),(900,1080),(1080,1260))
             for offset in range(28):
@@ -80,10 +83,10 @@ def register(app,engine,Actor):
                         rec=next((x for x in student.weekly if x.weekday==weekday),None)
                         current_slot=ex if ex is not None else rec
                         if current_slot is None:counts["unknown"]+=1
-                        elif any(w.start<=begin and w.end>=end for w in current_slot.windows):counts["available"]+=1
+                        elif covers(current_slot.windows,begin,end):counts["available"]+=1
                         else:counts["unavailable"]+=1
                     result.append({"date":current.isoformat(),"start":begin,"end":end,"total":len(profiles),"available":counts["available"],"unavailable":counts["unavailable"],"unknown":counts["unknown"],"tentative":0})
-            return {"institution":institution,"total_students":len(profiles),"timezone":"Asia/Kolkata","planning_week_start":window["planning_week_start"],"slots":result}
+            return {"institution":institution,"year":year,"group":group,"filter_options":{"years":sorted({s.year for s in all_profiles}),"groups":sorted({g for s in all_profiles for g in s.groups})},"total_students":len(profiles),"timezone":"Asia/Kolkata","planning_week_start":window["planning_week_start"],"slots":result}
     @app.get("/api/v1/admin/students")
     def student_page(a:Actor,offset:int=0,limit:int=25,search:str=""):
         if offset<0 or not 1<=limit<=100:fail(422,"Invalid pagination")
