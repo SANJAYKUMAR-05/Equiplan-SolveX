@@ -61,3 +61,19 @@ The Next.js application now reuses the validated Phase III workflows and adds st
 **Pending against the master implementation brief:** polished independent App Router page modules (the functional views currently use a shared client application), production-grade Supabase account provisioning, Alembic migrations, Redis/Celery notification delivery, real email/SMS/WhatsApp providers, hybrid session allocation, complete student/institution bulk import workflow, proper CSV quoted-field support, confirmed-event replanning, and full Playwright mobile E2E acceptance. Do not use real student data or expose the demo role picker publicly.
 
 Development quick start: `docker compose up --build -d`. Open `http://localhost:3000/login` and select a labelled synthetic role. Use `http://localhost:8000/docs` for REST documentation. No live messages are sent.
+
+
+## Availability collection and reminders — implementation review
+The office heatmap now shows Saturday/Sunday completeness for each of the
+four weeks in the demonstration planning horizon. Explicit UNAVAILABLE
+responses count as submitted; missing availability remains UNKNOWN. Office
+users can review incomplete respondents and queue one in-app reminder per
+student per week. The database enforces deduplication and updates the
+student's reminder status when both weekend days are answered.
+
+There is **no external notification provider**: no email, SMS or WhatsApp
+messages are sent. The UI explicitly labels this as a synthetic-only in-app
+demonstration. Real outbound reminders and a rolling planning horizon remain
+separate follow-on work. Quick weekend presets let students submit a repeatable
+Saturday/Sunday pattern with fewer taps; date-specific exceptions still
+override the recurring pattern.
