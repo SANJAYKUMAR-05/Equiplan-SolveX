@@ -1,4 +1,7 @@
 import tempfile, unittest
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from unittest.mock import patch
 from sqlalchemy import select, func
 from fastapi.testclient import TestClient
 from equiplan_app.api import create_app
@@ -7,6 +10,9 @@ from equiplan_app.service import run_one
 
 class Integration(unittest.TestCase):
     def setUp(self):
+        # The synthetic 2026 fixture is independent of the wall clock.
+        self._scheduling_clock=patch('equiplan_app.scheduling_safety.ist_now',return_value=datetime(2026,11,25,12,0,tzinfo=ZoneInfo('Asia/Kolkata')))
+        self._scheduling_clock.start();self.addCleanup(self._scheduling_clock.stop)
         self.tmp=tempfile.TemporaryDirectory();self.url='sqlite:///'+self.tmp.name+'/test.db';self.start()
     def start(self):
         self.app=create_app(self.url,demo=True,start_worker=False,student_count=40,institution_count=5);self.client=TestClient(self.app);self.client.__enter__()

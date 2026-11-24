@@ -13,6 +13,7 @@ from sqlalchemy import select, update, insert, func
 from equiplan_v1.domain import Student, Option, Weekly, ExceptionDay, Snapshot, Policy, Identifier
 from . import db as d
 from .planning_window import planning_window
+from .scheduling_safety import ensure_schedulable
 from .service import require, get_plan, get_job, active_snap, plan_summary, enqueue, run_one, approve, outbox_add, uid, fail
 
 class Strict(BaseModel):model_config=ConfigDict(extra='forbid')
@@ -99,6 +100,8 @@ def create_app(database_url=None,demo=None,start_worker=True,student_count=1000,
         try:active_snap(c,[o.model_dump(mode='json') for o in body.options])
         except ValidationError:fail(422,'Invalid option IDs, targeting, or planning constraints')
         if not body.title.strip():fail(422,'Title required')
+        with_anchor=d.one(c,d.control,d.control.c.id==1)['week_start']
+        ensure_schedulable(body.options,with_anchor,stage='draft')
         return [o.model_dump(mode='json') for o in body.options]
 
     @app.get('/api/v1/health')

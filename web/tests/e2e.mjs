@@ -36,6 +36,23 @@ try {
    await page.getByRole("button",{name:/Queue .* in-app reminders|No new reminders to queue/}).waitFor();
    await page.getByText("In-app demo only · No SMS, email or WhatsApp").waitFor();
  });
+ await step("office planner limits past session dates",async()=>{
+   await page.getByRole("button",{name:"Planner"}).click();
+   await page.getByRole("heading",{name:"Session planner"}).waitFor();
+   await page.getByRole("button",{name:"+ New request"}).click();
+   const when=page.locator('input[type="date"]').first();
+   await when.waitFor();
+   const min=await when.getAttribute("min");
+   const max=await when.getAttribute("max");
+   const value=await when.inputValue();
+   const today=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"})
+     .formatToParts(new Date());
+   const v=Object.fromEntries(today.map(x=>[x.type,x.value]));
+   const todayISO=`${v.year}-${v.month}-${v.day}`;
+   assert(min>=todayISO,`Date picker minimum ${min} is earlier than IST today ${todayISO}`);
+   assert(value>=min && value<=max,`Default candidate date ${value} is outside ${min}–${max}`);
+   await page.getByRole("button",{name:"Cancel"}).click();
+ });
  await step("student dashboard and editable travel profile",async()=>{
    await page.getByRole("button",{name:"Sign out"}).click();
    await page.getByRole("button",{name:/Student 00-000/}).click();
@@ -43,7 +60,7 @@ try {
    await page.getByRole("button",{name:"Availability"}).click();
    await page.getByRole("heading",{name:"Weekend quick fill"}).waitFor();
    await page.locator('input[aria-label="Exception date"]').waitFor();
-   assert.equal(await page.locator('input[aria-label="Exception date"]').getAttribute("min"),windowInfo.planning_week_start);
+   assert((await page.locator('input[aria-label="Exception date"]').getAttribute("min")??"")>=windowInfo.planning_week_start);
    await page.getByRole("button",{name:/Both unavailable/}).click();
    assert.equal(await page.getByRole("combobox",{name:"Saturday status"}).inputValue(),"unavailable");
    assert.equal(await page.getByRole("combobox",{name:"Sunday status"}).inputValue(),"unavailable");

@@ -1,6 +1,7 @@
 """Time-jump regression: rolling date window must never rebase persisted records."""
-from datetime import date
+from datetime import date, datetime
 from unittest import TestCase
+from zoneinfo import ZoneInfo
 from unittest.mock import patch
 import tempfile
 
@@ -16,6 +17,8 @@ from equiplan_v1.domain import Student, Option, Snapshot
 
 class MovingWindow(TestCase):
     def setUp(self):
+        self._scheduling_clock=patch('equiplan_app.scheduling_safety.ist_now',return_value=datetime(2026,11,25,12,0,tzinfo=ZoneInfo('Asia/Kolkata')))
+        self._scheduling_clock.start();self.addCleanup(self._scheduling_clock.stop)
         self.tmp = tempfile.TemporaryDirectory()
         self.app = create_app("sqlite:///" + self.tmp.name + "/window.db",
                               demo=True, start_worker=False, student_count=40, institution_count=5)
@@ -110,7 +113,7 @@ class MovingWindow(TestCase):
             self.assertEqual(row["week_start"],"2026-11-23")
 
     def test_future_option_and_future_nudge(self):
-        with patch("equiplan_app.planning_window.today_ist",return_value=date(2026,12,29)):
+        with patch("equiplan_app.planning_window.today_ist",return_value=date(2026,12,29)), patch("equiplan_app.scheduling_safety.ist_now",return_value=datetime(2026,12,29,8,0,tzinfo=ZoneInfo("Asia/Kolkata"))):
             p=self.call("GET","/student/availability",self.student)
             self.call("PUT","/student/availability",self.student,
                       {"expected_revision":p["revision"],"weekly":[],
