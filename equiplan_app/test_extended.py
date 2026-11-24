@@ -41,6 +41,41 @@ class ExtendedAPI(unittest.TestCase):
             self.assertEqual(row["available"]+row["unavailable"]+row["unknown"],40)
         self.request("GET","/office/heatmap",self.student,code=403)
         self.assertEqual(self.request("GET","/office/heatmap?institution=i00",self.office)["total_students"],len(self.request("GET","/office/availability?institution=i00",self.office)))
+    def test_heatmap_combines_institution_year_group(self):
+        roster=self.request("GET","/office/availability",self.office)
+        first=roster[0]["profile"]
+        group=first["groups"][0]
+        year=first["year"]
+        institution=first["institution"]
+        targeted=[r["profile"] for r in roster if r["profile"]["institution"]==institution and r["profile"]["year"]==year and group in r["profile"]["groups"]]
+        heat=self.request("GET",f"/office/heatmap?institution={institution}&year={year}&group={group}",self.office)
+        self.assertEqual(heat["total_students"],len(targeted))
+        self.assertIn(year,heat["filter_options"]["years"])
+        self.assertIn(group,heat["filter_options"]["groups"])
+        for row in heat["slots"]:
+            self.assertEqual(row["available"]+row["unknown"]+row["unavailable"],len(targeted))
+        self.assertEqual(self.request("GET","/office/heatmap?group=none-existent",self.office)["total_students"],0)
+        self.request("GET","/office/heatmap?year=0",self.office,code=422)
+        self.request("GET","/office/heatmap?year=1&group=g0",self.student,code=403)
+
+    def test_heatmap_adjacent_windows_match_solver(self):
+        from datetime import date
+        from unittest.mock import patch
+        from sqlalchemy import update
+        from equiplan_app import db
+        with db.write(self.app.state.engine) as c:
+            student=db.one(c,db.students,db.students.c.id=="s00-000")
+            profile=student["profile"]
+            profile["weekly"]=[{"weekday":5,"windows":[{"start":540,"end":630},{"start":630,"end":720}]}]
+            profile["exceptions"]=[]
+            c.execute(update(db.students).where(db.students.c.id=="s00-000").values(profile=profile))
+            c.execute(update(db.users).where(db.users.c.role=="student",db.users.c.id!="s00-000").values(active=False))
+        with patch("equiplan_app.planning_window.today_ist",return_value=date(2026,11,25)):
+            heat=self.request("GET","/office/heatmap",self.office)
+        first=next(row for row in heat["slots"] if row["date"]=="2026-11-28" and row["start"]==540)
+        self.assertEqual(first["available"],1)
+        self.assertEqual(first["total"],1)
+
     def test_admin_students_pagination(self):
         page=self.request("GET","/admin/students?limit=10",self.admin)
         self.assertEqual(page["total"],40)

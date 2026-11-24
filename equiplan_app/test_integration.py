@@ -55,6 +55,21 @@ class Integration(unittest.TestCase):
         self.assertEqual(self.call('POST','/office/plans/demo-plan/reminders',self.office)['queued'],count-1)
         self.assertEqual(self.call('POST','/office/plans/demo-plan/reminders',self.office)['queued'],0)
         self.assertEqual(self.call('GET','/office/plans',self.office)[0]['state'],'CONFIRMED')
+    def test_confirmed_attendance_list_filters_rsvp_not_actual_attendance(self):
+        job=self.optimize();self.approval(job)
+        rows=self.call('GET','/office/plans/demo-plan/invitations',self.office)
+        first,second=rows[:2]
+        self.call('PATCH',f"/student/invitations/{first['id']}/rsvp",self.login(first['student_id']),{'expected_revision':first['revision'],'rsvp':'ACCEPTED'})
+        self.call('PATCH',f"/student/invitations/{second['id']}/rsvp",self.login(second['student_id']),{'expected_revision':second['revision'],'rsvp':'DECLINED'})
+        accepted=self.call('GET','/office/plans/demo-plan/invitations?rsvp=ACCEPTED',self.office)
+        self.assertEqual([i['id'] for i in accepted],[first['id']])
+        self.assertEqual(accepted[0]['attendance'],'UNRECORDED')
+        declined=self.call('GET','/office/plans/demo-plan/invitations?rsvp=DECLINED',self.office)
+        self.assertEqual([i['id'] for i in declined],[second['id']])
+        self.assertEqual(len(self.call('GET','/office/plans/demo-plan/invitations?rsvp=PENDING',self.office)),len(rows)-2)
+        self.call('GET','/office/plans/demo-plan/invitations?rsvp=ACCEPTED',self.student,status=403)
+        self.call('GET','/office/plans/demo-plan/invitations?rsvp=UNKNOWN',self.office,status=422)
+
     def test_stale_on_student_edit(self):
         j=self.optimize();self.change_availability();self.approval(j,409);self.assertTrue(self.call('GET',f'/office/jobs/{j["id"]}',self.office)['stale'])
         self.assertEqual(self.call('GET','/office/plans/demo-plan/invitations',self.office),[])

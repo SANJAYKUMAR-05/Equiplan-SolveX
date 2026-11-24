@@ -115,3 +115,27 @@ but **server-side validation is authoritative**, including same-day times.
 No delivery provider, migration, background scheduler or new infrastructure
 is introduced. The synthetic 2026 regression fixture uses a deterministic
 clock so tests remain repeatable after that demonstration weekend passes.
+
+## MH26-03 acceptance audit (25 November 2026)
+
+Scope: official Problem Statement Catalogue, printed pages 6–7, using only synthetic data.
+
+| Requirement | Current prototype |
+|---|---|
+| Student weekly/weekend availability, recurring patterns and date exceptions | Implemented |
+| Student, Office and Admin role separation | Implemented in synthetic demo; live Supabase provisioning remains pending |
+| Office availability by institution, year or group | Combined cohort filters and full-slot availability counts implemented; reminder targeting remains institution-based |
+| Suggest event dates and let office confirm | CP-SAT candidate optimization and human confirmation implemented |
+| Session invites and confirmed-attendance list | In-app invitations, separate accepted RSVP list and recorded attendance implemented |
+| Reminders via email, SMS or WhatsApp | External provider not configured; in-app reminder demonstration only |
+| Add/import students and institutions, manage roles | Synthetic student CSV import, institution add/deactivate and demo staff creation; bulk institution import and full staff lifecycle pending |
+| Remove old data and activity log | Activity log and non-destructive account deactivation implemented; historical data clean-up remains pending |
+
+This is a hackathon prototype, not a production release. Attendance recording in the synthetic walkthrough is a simulation; no real session or message is sent.
+
+For a write-enabled end-to-end browser check, use a disposable synthetic-only instance:
+```bash
+cd web
+EQUIPLAN_ACCEPTANCE_URL=http://127.0.0.1:3002 EQUIPLAN_ACCEPTANCE_DISPOSABLE=1 node tests/acceptance.mjs
+```
+The test creates a synthetic student, saves availability on a phone-sized viewport, filters the audience, creates and optimizes a session, confirms the invitation, accepts RSVP, records attendance and checks the audit log. Do not run it against the team's normal shared demo database.

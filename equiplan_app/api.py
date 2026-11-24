@@ -204,10 +204,13 @@ def create_app(database_url=None,demo=None,start_worker=True,student_count=1000,
                 d.bump(c)
             d.log(c,a['id'],'plan_cancelled',pid);return {'state':'CANCELLED'}
     @app.get('/api/v1/office/plans/{pid}/invitations')
-    def office_invites(pid:Identifier,a:Actor):
+    def office_invites(pid:Identifier,a:Actor,rsvp:Literal["PENDING","ACCEPTED","DECLINED"]|None=None):
         role(a,('office','admin'))
         with engine.connect() as c:
-            get_plan(c,pid);return d.many(c,select(d.invites,d.users.c.name.label('student_name')).select_from(d.invites.join(d.users,d.invites.c.student_id==d.users.c.id)).where(d.invites.c.plan_id==pid).order_by(d.invites.c.student_id))
+            get_plan(c,pid)
+            query=select(d.invites,d.users.c.name.label('student_name')).select_from(d.invites.join(d.users,d.invites.c.student_id==d.users.c.id)).where(d.invites.c.plan_id==pid)
+            if rsvp:query=query.where(d.invites.c.rsvp==rsvp)
+            return d.many(c,query.order_by(d.invites.c.student_id,d.invites.c.option_id))
     @app.patch('/api/v1/office/invitations/{iid}/attendance')
     def attendance(iid:Identifier,body:Attendance,a:Actor):
         with d.write(engine) as c:
