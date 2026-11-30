@@ -1,10 +1,26 @@
-# EquiPlan — SolveX
+# EquiPlan — Student Availability & Event Scheduling Platform
 
-**MH26-03 | Maatram HackForge | Student Availability Planner**
+**An intelligent scheduling platform powered by OR-Tools CP-SAT optimization**
 
-EquiPlan helps the office team plan community events around student availability, location, travel time, capacity and institutional reach. A CP-SAT engine produces auditable recommendations; the office retains final confirmation authority.
+EquiPlan is a student availability-based event scheduling platform designed to help institutions organize community events efficiently.
 
-> **Current status:** Phase III integrated prototype, synthetic data only. This private repository is for team review and feedback. Do not enter actual student data or publish demo credentials.
+The platform considers student availability, geographical location, travel time, session capacity, and institutional reach to generate feasible and balanced scheduling recommendations.
+
+It uses an optimization engine to evaluate scheduling constraints and recommend suitable event sessions, while keeping final approval under the control of the office team.
+
+### Tech Stack
+
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
+- **Backend:** Python, FastAPI
+- **Database:** PostgreSQL
+- **Optimization:** Google OR-Tools CP-SAT
+- **Infrastructure:** Docker, Docker Compose
+
+### Project Status
+
+Phase III integrated prototype — synthetic data only.
+
+> This project is an adaptation and further development of the original EquiPlan project. Original contributors and ownership are credited in the repository.
 
 ## Run locally
 
